@@ -62,7 +62,11 @@ left alone, so search engines see every picture.
 
 - A lazy picture with no `width` and `height` gets its shape from the file
   (`data-sbm-size`), so nothing moves when it comes.
-- Its `alt` waits as `aria-label`, so links and screen readers keep the name.
+- Its `alt` (and an `img`'s `title`, drawn when there is no `alt`) waits as
+  `aria-label` with `role="img"`, so links and screen readers keep the name.
+  The `alt` is taken off, not left as `alt=""`: `alt=""` beside an
+  `aria-label` is axe's `presentation-role-conflict`, which failed
+  Lighthouse's Agentic Browsing check of the accessibility tree (4 Dec).
 - The corner decorations (`.shape1`, `.shape2`) are not held: their styles read
   the picture's address (`decorations.css`).
 - A picture that must be there at once has no `loading="lazy"`.

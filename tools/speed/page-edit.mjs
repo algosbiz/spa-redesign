@@ -411,19 +411,21 @@ export function editPage(html, sizes) {
       }
       const size = el.getAttribute("data-sbm-size");
       if (size) el.style.setProperty("--sbm-size", size);
-      for (const name of ["srcset", "src", "alt"]) {
+      for (const name of ["srcset", "src", "alt", "title"]) {
         const value = el.getAttribute(name);
         if (value === null || (name === "alt" && !value)) continue;
+        // An image without src draws its alt text in its place, or its title
+        // when it has no alt, so those wait too. An iframe keeps its title.
+        if (name === "title" && (el.tagName !== "IMG" || el.hasAttribute("alt"))) continue;
         el.setAttribute("data-sbm-" + name, value);
-        // An image without src draws its alt text, so that waits too; its name
-        // stays, for a screen reader and for the link it may be in.
-        if (name !== "alt") el.removeAttribute(name);
-        else {
-          el.setAttribute("alt", "");
-          if (!el.hasAttribute("aria-label") && !el.hasAttribute("role")) {
-            el.setAttribute("role", "img");
-            el.setAttribute("aria-label", value);
-          }
+        el.removeAttribute(name);
+        // Its name stays, for a screen reader and for the link it may be in.
+        // Not beside alt="": that says decoration and gives a name at once
+        // (axe presentation-role-conflict), which fails Lighthouse's
+        // Agentic Browsing check of the accessibility tree.
+        if (name !== "src" && name !== "srcset" && !el.hasAttribute("aria-label") && !el.hasAttribute("role")) {
+          el.setAttribute("role", "img");
+          el.setAttribute("aria-label", value);
         }
       }
     }
@@ -441,14 +443,17 @@ export function editPage(html, sizes) {
         // One React has given a value of its own since keeps it.
         if (!el.hasAttribute(name)) el.setAttribute(name, value);
       }
-      // The alt text comes back with the picture: a browser draws it in the
-      // picture's place until then, and the place changes size.
+      // The alt text and title come back with the picture: a browser draws
+      // them in the picture's place until then, and the place changes size.
       const alt = el.getAttribute("data-sbm-alt");
-      if (alt === null) return;
+      const title = el.getAttribute("data-sbm-title");
+      if (alt === null && title === null) return;
       const named = () => {
         el.removeAttribute("data-sbm-alt");
-        if (!el.getAttribute("alt")) el.setAttribute("alt", alt);
-        if (el.getAttribute("aria-label") !== alt) return;
+        el.removeAttribute("data-sbm-title");
+        if (alt !== null && !el.getAttribute("alt")) el.setAttribute("alt", alt);
+        if (title !== null && !el.hasAttribute("title")) el.setAttribute("title", title);
+        if (el.getAttribute("aria-label") !== (alt !== null ? alt : title)) return;
         el.removeAttribute("aria-label");
         el.removeAttribute("role");
       };
