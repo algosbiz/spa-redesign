@@ -26,6 +26,34 @@ export const SPA_ID = `${business.url}/#spa`;
 
 const provider = { "@id": SPA_ID };
 
+/**
+ * The spa's address, as every DaySpa block gives it.
+ */
+const spaAddress = () => ({
+  "@type": "PostalAddress",
+  streetAddress: `${business.address.street}, Petitenget`,
+  addressLocality: business.address.locality,
+  addressRegion: business.address.region,
+  postalCode: business.address.postalCode,
+  addressCountry: business.address.country,
+});
+
+/**
+ * The fields Google requires of every DaySpa block (4 Dec 2026: the price
+ * list's block, which only added the catalogue to the spa by its @id, showed
+ * "Missing required address / name" in the Rich Results Test). A block that
+ * refers to the spa starts from these, so it reads complete on its own.
+ */
+const spaCore = () => ({
+  "@type": "DaySpa",
+  "@id": SPA_ID,
+  name: business.name,
+  url: business.url,
+  image: absoluteUrl("/images/home/homepage-1.webp"),
+  telephone: business.phoneDisplay,
+  address: spaAddress(),
+});
+
 /** Home service areas, as the outcall page lists them. */
 export const homeServiceAreas = {
   near: ["Seminyak", "Petitenget", "Kerobokan", "Canggu", "North Kuta", "Kuta"],
@@ -46,14 +74,7 @@ export function spaSchema() {
     foundingDate: String(business.foundedYear),
     telephone: business.phoneDisplay,
     email: business.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: `${business.address.street}, Petitenget`,
-      addressLocality: business.address.locality,
-      addressRegion: business.address.region,
-      postalCode: business.address.postalCode,
-      addressCountry: business.address.country,
-    },
+    address: spaAddress(),
     // Where Google Maps places the spa (the /contact/ map).
     geo: { "@type": "GeoCoordinates", latitude: -8.6780657, longitude: 115.1607164 },
     hasMap: business.listings.google,
@@ -238,8 +259,7 @@ export function priceListSchema() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "DaySpa",
-        "@id": SPA_ID,
+        ...spaCore(),
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           "@id": `${url}#catalog`,
@@ -375,10 +395,7 @@ export function homeServiceSchema({
  * spa block elsewhere on the page).
  */
 const spaByline = {
-  "@type": "DaySpa",
-  "@id": SPA_ID,
-  name: business.name,
-  url: business.url,
+  ...spaCore(),
   logo: absoluteUrl("/images/logo/sbm.webp"),
 };
 
