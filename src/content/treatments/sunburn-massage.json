@@ -64,6 +64,10 @@
             "label": "Sunburn treatment price"
           },
           {
+            "href": "#after-sun-package",
+            "label": "After-sun package"
+          },
+          {
             "href": "#aloe-vera-massage",
             "label": "Aloe vera massage"
           },
@@ -151,6 +155,46 @@
           }
         }
       ]
+    },
+    {
+      "type": "div",
+      "props": {
+        "id": "after-sun-package",
+        "className": "page-anchor"
+      }
+    },
+    {
+      "type": "CompareTable",
+      "props": {
+        "leftShapeSrc": "/images/shape/feature-six-shape.png",
+        "title": "After-Sun Package",
+        "text": "The aloe vera sunburn treatment with a cream bath for sun-dried hair, for less than booking them one by one. Price per person, tax included.",
+        "caption": "After-sun package and price",
+        "columns": [
+          {
+            "name": "What It Adds",
+            "short": "Adds"
+          },
+          {
+            "name": "Booked Separately",
+            "short": "Separately"
+          },
+          {
+            "name": "Package Price",
+            "short": "Package"
+          }
+        ],
+        "rows": [
+          {
+            "label": "With a cream bath",
+            "values": [
+              "A hair and scalp treatment for hair dried by sun and salt water",
+              "IDR 434.000",
+              "IDR 410.000"
+            ]
+          }
+        ]
+      }
     },
     {
       "type": "div",

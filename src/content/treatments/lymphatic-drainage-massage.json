@@ -541,8 +541,8 @@
       "type": "CompareTable",
       "props": {
         "leftShapeSrc": "/images/shape/feature-six-shape.webp",
-        "title": "Lymphatic Drainage with Another Treatment",
-        "text": "Each of these adds one more treatment to a 1-hour lymphatic drainage massage, in the same visit to the spa.",
+        "title": "Lymphatic Massage Packages",
+        "text": "Each of these adds one more treatment to a 1-hour lymphatic drainage massage in the same visit; the packages cost less than booking them one by one. Prices per person, tax included.",
         "caption": "Lymphatic drainage massage combined with another treatment, per person",
         "columns": [
           {
@@ -570,17 +570,17 @@
             ]
           },
           {
-            "label": "With foot reflexology",
+            "label": "With foot reflexology (package)",
             "values": [
               "30 minutes of thumb and finger pressure on the feet",
-              "IDR 428.000"
+              "IDR 400.000 (IDR 428.000 booked separately)"
             ]
           },
           {
-            "label": "With a body scrub",
+            "label": "With a body scrub (package)",
             "values": [
               "An exfoliating scrub in a scent you choose",
-              "IDR 498.000"
+              "IDR 465.000 (IDR 498.000 booked separately)"
             ]
           }
         ]

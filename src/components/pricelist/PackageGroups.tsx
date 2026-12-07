@@ -27,7 +27,10 @@ function priceWords(group: PackageGroup, t: I18n["t"]) {
       }
     : {
         kicker: t("From {low} per person", values),
-        answer: t("{count} packages from {low} to {high} per person, each {includes}.", values),
+        answer:
+          prices.length === 1
+            ? t("One package at {low} per person: {includes}.", values)
+            : t("{count} packages from {low} to {high} per person, each {includes}.", values),
       };
 }
 

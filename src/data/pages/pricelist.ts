@@ -986,6 +986,40 @@ export const pricelistPage = {
       ]
     },
     {
+      title: "Sports Massage Packages",
+      includes: "a 1-hour sports massage with a head massage or foot reflexology",
+      description: "For muscles worked hard by surfing, running or hiking, with a second treatment in the same visit. More about our [sports massage in Seminyak](/seminyak/sport-massage/).",
+      cardTitle: "Sports",
+      packages: [
+        {
+          price: "IDR 350.000",
+          items: [
+            {
+              duration: "1 Hr",
+              service: "Sports Massage"
+            },
+            {
+              duration: "30 Mins",
+              service: "Head Massage"
+            }
+          ]
+        },
+        {
+          price: "IDR 420.000",
+          items: [
+            {
+              duration: "1 Hr",
+              service: "Sports Massage"
+            },
+            {
+              duration: "1 Hr",
+              service: "Reflexology"
+            }
+          ]
+        }
+      ]
+    },
+    {
       title: "Thai Massage Packages",
       includes: "a 1-hour Thai massage with a facial, cream bath, body scrub or manicure",
       description: "A good choice when you feel stiff or tired: stretching and gentle pressure leave you feeling lighter.",
@@ -1052,6 +1086,27 @@ export const pricelistPage = {
             {
               duration: "30 Mins",
               service: "Body Scrub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      title: "After-Sun Package",
+      includes: "a 1-hour aloe vera sunburn treatment with a cream bath",
+      description: "Cool, rehydrate and care for skin and hair after the sun, salt water and the pool. More about our [sunburn treatment in Seminyak](/seminyak/sunburn-massage/).",
+      cardTitle: "After-Sun",
+      packages: [
+        {
+          price: "IDR 410.000",
+          items: [
+            {
+              duration: "1 Hr",
+              service: "Sunburn Treatment"
+            },
+            {
+              duration: "45 Mins",
+              service: "Cream Bath"
             }
           ]
         }
@@ -1278,6 +1333,40 @@ export const pricelistPage = {
       ]
     },
     {
+      title: "Deep Tissue Massage Packages",
+      includes: "a 1-hour deep tissue massage with a head massage or a body scrub",
+      description: "Firm, slow work on the muscles that stay tight, then a lighter treatment to finish. More about our [deep tissue massage in Seminyak](/seminyak/deep-tissue-massage/).",
+      cardTitle: "Deep Tissue",
+      packages: [
+        {
+          price: "IDR 350.000",
+          items: [
+            {
+              duration: "1 Hr",
+              service: "Deep Tissue Massage"
+            },
+            {
+              duration: "30 Mins",
+              service: "Head Massage"
+            }
+          ]
+        },
+        {
+          price: "IDR 420.000",
+          items: [
+            {
+              duration: "1 Hr",
+              service: "Deep Tissue Massage"
+            },
+            {
+              duration: "30 Mins",
+              service: "Body Scrub"
+            }
+          ]
+        }
+      ]
+    },
+    {
       title: "Facial Packages",
       includes: "a 1-hour Bali Moon Facial with a Balinese, Thai or warm candle massage, some with a body scrub or cream bath",
       description: "Cleansing and gentle care that keep your skin balanced and comfortable. More about our [facials in Seminyak](/seminyak/facial/).",
@@ -1340,6 +1429,40 @@ export const pricelistPage = {
             {
               duration: "1 Hr",
               service: "Warm Candle"
+            },
+            {
+              duration: "30 Mins",
+              service: "Body Scrub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      title: "Lymphatic Massage Packages",
+      includes: "a 1-hour lymphatic drainage massage with foot reflexology or a body scrub",
+      description: "Very light, slow strokes for legs that feel heavy after a flight or a hot day, with a second treatment in the same visit. More about our [lymphatic drainage massage in Seminyak](/seminyak/lymphatic-drainage-massage/).",
+      cardTitle: "Lymphatic",
+      packages: [
+        {
+          price: "IDR 400.000",
+          items: [
+            {
+              duration: "1 Hr",
+              service: "Lymphatic Massage"
+            },
+            {
+              duration: "30 Mins",
+              service: "Reflexology"
+            }
+          ]
+        },
+        {
+          price: "IDR 465.000",
+          items: [
+            {
+              duration: "1 Hr",
+              service: "Lymphatic Massage"
             },
             {
               duration: "30 Mins",
@@ -1494,7 +1617,12 @@ export const pricelistPage = {
     "Hot Stone": "/images/icon/icon-spa/Hot Stone.webp",
     "Bali Moon Facial": "/images/icon/icon-spa/Biokos Facial.webp",
     "Mani Pedi": "/images/icon/icon-spa/menipedi.webp",
-    "Couple Massage": "/images/icon/icon-spa/Couple Massage.webp"
+    "Couple Massage": "/images/icon/icon-spa/Couple Massage.webp",
+    // No icons of their own yet (7 Dec): the closest existing ones.
+    "Lymphatic": "/images/icon/icon-spa/Balinese.webp",
+    "Sports": "/images/icon/icon-spa/Balinese.webp",
+    "Deep Tissue": "/images/icon/icon-spa/Balinese.webp",
+    "After-Sun": "/images/icon/icon-spa/Cream Bath.webp"
   } as Record<string, string>,
 
   faq: {
