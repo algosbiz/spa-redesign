@@ -174,9 +174,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/coupledeeptissumassage.webp",
     desc: "A deeper-pressure massage for two, focused on easing tight muscles and improving comfort.",
     options: [
-      { label: "1 Hour · 2 pax", price: "IDR 539.000" },
-      { label: "1.5 Hours · 2 pax", price: "IDR 719.000" },
-      { label: "2 Hours · 2 pax", price: "IDR 1.039.000" },
+      { label: "1 Hour · 2 pax", price: "IDR 559.000" },
+      { label: "1.5 Hours · 2 pax", price: "IDR 819.000" },
+      { label: "2 Hours · 2 pax", price: "IDR 1.059.000" },
     ],
   },
   {
@@ -188,9 +188,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/couplemassage.webp",
     desc: "A side-by-side massage using steady pressure and flowing movements for shared relaxation.",
     options: [
-      { label: "1 Hour · 2 pax", price: "IDR 319.000" },
-      { label: "1.5 Hours · 2 pax", price: "IDR 479.000" },
-      { label: "2 Hours · 2 pax", price: "IDR 659.000" },
+      { label: "1 Hour · 2 pax", price: "IDR 379.000" },
+      { label: "1.5 Hours · 2 pax", price: "IDR 559.000" },
+      { label: "2 Hours · 2 pax", price: "IDR 719.000" },
     ],
   },
   {
@@ -251,9 +251,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/coupletraditionalmassage.webp",
     desc: "A side-by-side massage with firmer pressure to help release tension together.",
     options: [
-      { label: "1 Hour · 2 pax", price: "IDR 339.000" },
-      { label: "1.5 Hours · 2 pax", price: "IDR 519.000" },
-      { label: "2 Hours · 2 pax", price: "IDR 679.000" },
+      { label: "1 Hour · 2 pax", price: "IDR 399.000" },
+      { label: "1.5 Hours · 2 pax", price: "IDR 579.000" },
+      { label: "2 Hours · 2 pax", price: "IDR 759.000" },
     ],
   },
   {
@@ -265,9 +265,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/couplewarmcandle-2.webp",
     desc: "Two warm candle massages side by side: lukewarm wax from a natural shea butter candle, dripped onto the skin and massaged in.",
     options: [
-      { label: "1 Hour · 2 pax", price: "IDR 539.000" },
-      { label: "1.5 Hours · 2 pax", price: "IDR 799.000" },
-      { label: "2 Hours · 2 pax", price: "IDR 999.000" },
+      { label: "1 Hour · 2 pax", price: "IDR 639.000" },
+      { label: "1.5 Hours · 2 pax", price: "IDR 919.000" },
+      { label: "2 Hours · 2 pax", price: "IDR 1.219.000" },
     ],
   },
   {

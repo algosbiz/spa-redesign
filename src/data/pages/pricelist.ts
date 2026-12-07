@@ -42,7 +42,7 @@ export const pricelistPage = {
   seo: {
     title: "Massage Prices in Seminyak: Full Spa Menu | Spa Bali Moon",
     description:
-      "Every price at our Seminyak spa: Balinese massage from IDR 189.000, 30-minute massages from IDR 90.000, couples from IDR 319.000, and spa packages.",
+      "Every price at our Seminyak spa: Balinese massage from IDR 189.000, 30-minute massages from IDR 90.000, couples from IDR 379.000, and spa packages.",
   },
 
   banner: {
@@ -50,7 +50,7 @@ export const pricelistPage = {
     titleSpan: "Massage in Seminyak:",
     title: "Prices, Treatments & Packages",
     // The quick answer under the H1 (copy rewrite, 15 Oct).
-    text: "Massage at Spa Bali Moon in Seminyak starts at IDR 90.000 for 30 minutes. A one-hour Balinese massage is IDR 189.000 per person, and a couple's massage starts at IDR 319.000 for two. Open daily 9am–11pm at Jl. Pangkung Sari No. 30. Home service adds IDR 75.000 per therapist in the Seminyak area. All prices include tax.",
+    text: "Massage at Spa Bali Moon in Seminyak starts at IDR 90.000 for 30 minutes. A one-hour Balinese massage is IDR 189.000 per person, and a couple's massage starts at IDR 379.000 for two. Open daily 9am–11pm at Jl. Pangkung Sari No. 30. Home service adds IDR 75.000 per therapist in the Seminyak area. All prices include tax.",
     buttonText: "Book Now",
     image: "/images/banners/pricelist.webp",
     imagePosition: "70% 50%",
@@ -758,15 +758,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour · Balinese Massage · 2 Pax",
-              price: "IDR 319.000"
+              price: "IDR 379.000"
             },
             {
               time: "1.5 Hours · Balinese Massage · 2 Pax",
-              price: "IDR 479.000"
+              price: "IDR 559.000"
             },
             {
               time: "2 Hours · Balinese Massage · 2 Pax",
-              price: "IDR 659.000"
+              price: "IDR 719.000"
             }
           ],
           id: "couple-1",
@@ -778,15 +778,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour · Traditional Massage · 2 Pax",
-              price: "IDR 339.000"
+              price: "IDR 399.000"
             },
             {
               time: "1.5 Hours · Traditional Massage · 2 Pax",
-              price: "IDR 519.000"
+              price: "IDR 579.000"
             },
             {
               time: "2 Hours · Traditional Massage · 2 Pax",
-              price: "IDR 679.000"
+              price: "IDR 759.000"
             }
           ],
           id: "couple-2",
@@ -798,15 +798,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour · Deep Tissue Massage · 2 Pax",
-              price: "IDR 539.000"
+              price: "IDR 559.000"
             },
             {
               time: "1.5 Hours · Deep Tissue Massage · 2 Pax",
-              price: "IDR 719.000"
+              price: "IDR 819.000"
             },
             {
               time: "2 Hours · Deep Tissue Massage · 2 Pax",
-              price: "IDR 1.039.000"
+              price: "IDR 1.059.000"
             }
           ],
           id: "couple-3",
@@ -818,15 +818,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour · Warm Candle Massage · 2 Pax",
-              price: "IDR 539.000"
+              price: "IDR 639.000"
             },
             {
               time: "1.5 Hours · Warm Candle Massage · 2 Pax",
-              price: "IDR 799.000"
+              price: "IDR 919.000"
             },
             {
               time: "2 Hours · Warm Candle Massage · 2 Pax",
-              price: "IDR 999.000"
+              price: "IDR 1.219.000"
             }
           ],
           id: "couple-4",
@@ -1670,7 +1670,7 @@ export const pricelistPage = {
     },
     {
       question: "10. Are prices per person or per booking?",
-      answer: "At Spa Bali Moon, individual treatments and spa packages are priced per person. Couple treatments are priced for two people together; the \"2 pax\" label means the listed price covers both guests. For example, a one-hour couple Balinese massage at IDR 319.000 is the total for two people, not per person."
+      answer: "At Spa Bali Moon, individual treatments and spa packages are priced per person. Couple treatments are priced for two people together; the \"2 pax\" label means the listed price covers both guests. For example, a one-hour couple Balinese massage at IDR 379.000 is the total for two people, not per person."
     },
     {
       question: "11. How much extra is home service?",

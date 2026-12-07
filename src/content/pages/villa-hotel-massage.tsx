@@ -68,7 +68,7 @@ const FAQ = [
   {
     question: "Can we have a couples massage in our villa?",
     answer:
-      "Yes. Two therapists can give you a couples massage side by side in your villa or hotel room, bringing fresh linen, oils and everything the treatment needs. A one-hour couple Balinese massage is IDR 319.000 for two, plus IDR 150.000 home service fee for the two therapists in Seminyak. Tell us when you book so both therapists arrive together.",
+      "Yes. Two therapists can give you a couples massage side by side in your villa or hotel room, bringing fresh linen, oils and everything the treatment needs. A one-hour couple Balinese massage is IDR 379.000 for two, plus IDR 150.000 home service fee for the two therapists in Seminyak. Tell us when you book so both therapists arrive together.",
   },
 ];
 
@@ -203,10 +203,10 @@ export default function VillaHotelMassagePage() {
           { label: "Sports Massage", values: ["IDR 354.000", "IDR 484.000", "Not offered"] },
           { label: "Thai Massage", values: ["IDR 374.000", "IDR 504.000", "Not offered"] },
           { label: "Lymphatic Massage", values: ["IDR 404.000", "IDR 554.000", "IDR 704.000"] },
-          { label: "Couple Balinese, for two", values: ["IDR 469.000", "IDR 629.000", "IDR 809.000"] },
-          { label: "Couple traditional, for two", values: ["IDR 489.000", "IDR 669.000", "IDR 829.000"] },
-          { label: "Couple deep tissue, for two", values: ["IDR 689.000", "IDR 869.000", "IDR 1.189.000"] },
-          { label: "Couple warm candle, for two", values: ["IDR 689.000", "IDR 949.000", "IDR 1.149.000"] },
+          { label: "Couple Balinese, for two", values: ["IDR 529.000", "IDR 709.000", "IDR 869.000"] },
+          { label: "Couple traditional, for two", values: ["IDR 549.000", "IDR 729.000", "IDR 909.000"] },
+          { label: "Couple deep tissue, for two", values: ["IDR 709.000", "IDR 969.000", "IDR 1.209.000"] },
+          { label: "Couple warm candle, for two", values: ["IDR 789.000", "IDR 1.069.000", "IDR 1.369.000"] },
         ]}
       />
       <div id="villa-massage-booking" className="page-anchor" />
