@@ -29,10 +29,10 @@ export const home = {
   },
 
   hero: {
-    // The H1 reads "Day Spa in Seminyak at Spa Bali Moon" (25 Oct); "at"
+    // The H1 reads "Massage & Day Spa in Seminyak at Spa Bali Moon" (7 Dec, owner: for "massage seminyak"; was "Day Spa in Seminyak", 25 Oct); "at"
     // opens the last line (the highlighted part is a line of its own), so it
     // never stands alone on a line (19 Oct).
-    title: "Day Spa in Seminyak",
+    title: "Massage & Day Spa in Seminyak",
     highlightedTitle: "at Spa Bali Moon",
     text: "Since 2009, Spa Bali Moon has provided professional Balinese massage and spa treatments in Seminyak, Bali. Our experienced therapists offer traditional massage, body treatments, [facials](/seminyak/facial/), and beauty services at our Seminyak spa, with [home service](/outcall-home-service-massage/) also available for hotels and villas in nearby areas.",
     /*

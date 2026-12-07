@@ -68,6 +68,10 @@
             "label": "Prices and packages"
           },
           {
+            "href": "#all-facials",
+            "label": "All facials and prices"
+          },
+          {
             "href": "#facial-benefits",
             "label": "Benefits"
           },
@@ -223,6 +227,76 @@
       "type": "FeaturedPackage",
       "props": {
         "section": true
+      }
+    },
+    {
+      "type": "div",
+      "props": {
+        "id": "all-facials",
+        "className": "page-anchor"
+      }
+    },
+    {
+      "type": "CompareTable",
+      "props": {
+        "leftShapeSrc": "/images/shape/feature-six-shape.png",
+        "title": "All Facials in Seminyak and Their Prices",
+        "text": "Spa Bali Moon has six facials, from IDR 169.000 to IDR 269.000 per person, tax included, at our Seminyak spa or at your villa or hotel.",
+        "caption": "Facials at Spa Bali Moon in Seminyak, with prices per person",
+        "columns": [
+          {
+            "name": "Good For",
+            "short": "For"
+          },
+          {
+            "name": "Price per Person",
+            "short": "Price"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Bali Moon Tea Tree Facial",
+            "values": [
+              "Oily or blemish-prone skin: the 1-hour Bali Moon Facial with a tea tree mask",
+              "IDR 196.000"
+            ]
+          },
+          {
+            "label": "Bali Moon Gold Facial",
+            "values": [
+              "Dull, dry or sun-tired skin: the 1-hour Bali Moon Facial with gold and argan oil",
+              "IDR 269.000"
+            ]
+          },
+          {
+            "label": "Biokos Facial",
+            "values": [
+              "Dry, normal or oily skin: a customised facial with a facial massage and mask, with Biokos products",
+              "IDR 179.000"
+            ]
+          },
+          {
+            "label": "Mustika Ratu Facial",
+            "values": [
+              "Dry, normal or oily skin: a customised facial with a facial massage and mask, with Mustika Ratu products",
+              "IDR 169.000"
+            ]
+          },
+          {
+            "label": "Sari Ayu Facial",
+            "values": [
+              "Dry, normal or oily skin: a customised facial with a facial massage and mask, with Sari Ayu products",
+              "IDR 169.000"
+            ]
+          },
+          {
+            "label": "Viva Facial",
+            "values": [
+              "Dry, normal or oily skin: a customised facial with a facial massage and mask, with Viva products",
+              "IDR 169.000"
+            ]
+          }
+        ]
       }
     },
     {
@@ -411,7 +485,7 @@
                 "answer": "The Bali Moon Tea Tree Facial is IDR 196.000 and the Bali Moon Gold Facial is IDR 269.000 per person at Spa Bali Moon in Seminyak. Four facial packages from IDR 425.000 per person add a massage, some with a body scrub or cream bath. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area."
               },
               {
-                "question": "Which facial is right for my skin?",
+                "question": "What is the best facial in Seminyak for my skin?",
                 "answer": "At Spa Bali Moon, choose the Tea Tree Facial (IDR 196.000 per person) for oily, congested or blemish-prone skin, and the Gold Facial (IDR 269.000 per person) for dry, dehydrated or dull skin, or skin that feels tired after sun. For combination skin, tell your therapist how it feels and we'll suggest one."
               },
               {
