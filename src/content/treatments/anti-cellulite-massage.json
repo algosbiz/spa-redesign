@@ -25,7 +25,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "Cellulite massage is a firm, targeted massage on the thighs, hips, buttocks and abdomen that can temporarily improve the look of skin texture. Sessions are 1 hour (IDR 350.000), 1.5 hours (IDR 520.000) or 2 hours (IDR 695.000) per person. It is not a permanent solution, and results build gradually over regular sessions.",
+        "text": "Cellulite massage is a firm, targeted massage on the thighs, hips, buttocks and abdomen that can temporarily improve the look of skin texture. Sessions are 1 hour (IDR 389.000), 1.5 hours (IDR 569.000) or 2 hours (IDR 739.000) per person. It is not a permanent solution, and results build gradually over regular sessions.",
         "items": [
           {
             "label": "Treatment",
@@ -33,7 +33,7 @@
           },
           {
             "label": "Length and price",
-            "value": "Per person: 1 hour IDR 350.000 · 1.5 hours IDR 520.000 · 2 hours IDR 695.000"
+            "value": "Per person: 1 hour IDR 389.000 · 1.5 hours IDR 569.000 · 2 hours IDR 739.000"
           },
           {
             "label": "Where",
@@ -136,7 +136,7 @@
             "packages": [
               {
                 "name": "1 Hour",
-                "price": "IDR 350.000",
+                "price": "IDR 389.000",
                 "treatments": [
                   "First-time guests",
                   "One or two target areas",
@@ -145,7 +145,7 @@
               },
               {
                 "name": "1.5 Hours",
-                "price": "IDR 520.000",
+                "price": "IDR 569.000",
                 "treatments": [
                   "Multiple treatment areas",
                   "More detailed treatment",
@@ -154,7 +154,7 @@
               },
               {
                 "name": "2 Hours",
-                "price": "IDR 695.000",
+                "price": "IDR 739.000",
                 "treatments": [
                   "All main target areas",
                   "Most thorough treatment",
@@ -359,11 +359,11 @@
               },
               {
                 "question": "How much does a cellulite massage cost in Seminyak?",
-                "answer": "Cellulite massage at Spa Bali Moon in Seminyak costs IDR 350.000 for 1 hour, IDR 520.000 for 1.5 hours and IDR 695.000 for 2 hours per person. Longer sessions allow more time across multiple areas. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. Book on WhatsApp from 9am to 11pm."
+                "answer": "Cellulite massage at Spa Bali Moon in Seminyak costs IDR 389.000 for 1 hour, IDR 569.000 for 1.5 hours and IDR 739.000 for 2 hours per person. Longer sessions allow more time across multiple areas. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. Book on WhatsApp from 9am to 11pm."
               },
               {
                 "question": "How long does a cellulite massage take?",
-                "answer": "A cellulite massage at Spa Bali Moon in Seminyak takes 1 hour (IDR 350.000), 1.5 hours (IDR 520.000) or 2 hours (IDR 695.000) per person. Longer sessions give more time across several areas."
+                "answer": "A cellulite massage at Spa Bali Moon in Seminyak takes 1 hour (IDR 389.000), 1.5 hours (IDR 569.000) or 2 hours (IDR 739.000) per person. Longer sessions give more time across several areas."
               },
               {
                 "question": "Can I have a cellulite massage at my villa or hotel?",

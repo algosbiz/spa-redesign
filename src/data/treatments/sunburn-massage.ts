@@ -14,7 +14,7 @@ const sunburnMassage: Treatment = {
   cardImage: { src: "/images/treatments/cards/aloeveramassage.webp", alt: "Sunburn Treatment", width: 630, height: 580 },
   seo: {
     title: "Aloe Vera Sunburn Massage in Seminyak | Spa Bali Moon",
-    description: "Cool aloe vera and light, gentle strokes for skin that feels hot, dry or tight after the beach. A 1-hour sunburn treatment in Seminyak, IDR 250.000.",
+    description: "Cool aloe vera and light, gentle strokes for skin that feels hot, dry or tight after the beach. A 1-hour sunburn treatment in Seminyak, IDR 269.000.",
   },
   hero: {
     eyebrow: "After Sun Care",

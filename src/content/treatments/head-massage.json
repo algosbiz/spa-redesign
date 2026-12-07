@@ -24,7 +24,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "Our head massage works the scalp, temples, neck and upper shoulders, with or without oil. Sessions are 30 minutes (IDR 90.000), 1 hour (IDR 159.000), 1.5 hours (IDR 239.000) or 2 hours (IDR 330.000) per person, at our spa or at your villa or hotel. It's a good choice after long screen time or when your head and neck feel tight.",
+        "text": "Our head massage works the scalp, temples, neck and upper shoulders, with or without oil. Sessions are 30 minutes (IDR 90.000), 1 hour (IDR 169.000), 1.5 hours (IDR 249.000) or 2 hours (IDR 330.000) per person, at our spa or at your villa or hotel. It's a good choice after long screen time or when your head and neck feel tight.",
         "items": [
           {
             "label": "Treatment",
@@ -32,7 +32,7 @@
           },
           {
             "label": "Length and price",
-            "value": "Per person: 30 minutes IDR 90.000 · 1 hour IDR 159.000 · 1.5 hours IDR 239.000 · 2 hours IDR 330.000"
+            "value": "Per person: 30 minutes IDR 90.000 · 1 hour IDR 169.000 · 1.5 hours IDR 249.000 · 2 hours IDR 330.000"
           },
           {
             "label": "Where",
@@ -145,7 +145,7 @@
                 ]
               },
               {
-                "price": "IDR 159.000",
+                "price": "IDR 169.000",
                 "name": "1 Hour",
                 "treatments": [
                   "First-time guests",
@@ -154,7 +154,7 @@
                 ]
               },
               {
-                "price": "IDR 239.000",
+                "price": "IDR 249.000",
                 "name": "1.5 Hours",
                 "treatments": [
                   "Extended scalp massage",
@@ -371,11 +371,11 @@
               },
               {
                 "question": "How much does a head massage cost in Seminyak?",
-                "answer": "A head massage at Spa Bali Moon in Seminyak costs IDR 90.000 for 30 minutes, IDR 159.000 for 1 hour, IDR 239.000 for 1.5 hours and IDR 330.000 for 2 hours per person. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. You can pay by Visa, Mastercard or cash, and book on WhatsApp, 9am to 11pm daily."
+                "answer": "A head massage at Spa Bali Moon in Seminyak costs IDR 90.000 for 30 minutes, IDR 169.000 for 1 hour, IDR 249.000 for 1.5 hours and IDR 330.000 for 2 hours per person. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. You can pay by Visa, Mastercard or cash, and book on WhatsApp, 9am to 11pm daily."
               },
               {
                 "question": "How long does a head massage take?",
-                "answer": "A head massage at Spa Bali Moon in Seminyak takes 30 minutes (IDR 90.000), 1 hour (IDR 159.000), 1.5 hours (IDR 239.000) or 2 hours (IDR 330.000) per person."
+                "answer": "A head massage at Spa Bali Moon in Seminyak takes 30 minutes (IDR 90.000), 1 hour (IDR 169.000), 1.5 hours (IDR 249.000) or 2 hours (IDR 330.000) per person."
               },
               {
                 "question": "Can I book a head massage for today?",

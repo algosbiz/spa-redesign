@@ -15,7 +15,7 @@ const traditionalMassage: Treatment = {
   cardImage: { src: "/images/treatments/cards/traditionalmassage.webp", alt: "Traditional Massage", width: 630, height: 580 },
   seo: {
     title: "Traditional Massage in Seminyak, Bali | Spa Bali Moon",
-    description: "Firm kneading and focused pressure to work out muscle tension. Traditional massage in Seminyak from IDR 90.000 for 30 minutes, at our spa or villa.",
+    description: "Firm kneading and focused pressure to work out muscle tension. Traditional massage in Seminyak from IDR 109.000 for 30 minutes, at our spa or villa.",
   },
   hero: {
     eyebrow: "Firm Body Care",

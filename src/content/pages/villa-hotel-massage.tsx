@@ -43,7 +43,7 @@ const FAQ = [
   {
     question: "Is there an additional fee for home service?",
     answer:
-      "Yes. An outcall fee of IDR 75.000 per therapist is added to the treatment price for hotels and villas in Seminyak, Petitenget and Kerobokan, and IDR 150.000 in Canggu, North Kuta and Kuta. The treatment itself costs the same as at our spa, so a one-hour Balinese massage is IDR 159.000 in the spa and IDR 234.000 in your room. In the Seminyak area, two therapists add IDR 150.000. Staying in a private home, or outside Seminyak? See our [outcall and home service massage across Bali](/outcall-home-service-massage/).",
+      "Yes. An outcall fee of IDR 75.000 per therapist is added to the treatment price for hotels and villas in Seminyak, Petitenget and Kerobokan, and IDR 150.000 in Canggu, North Kuta and Kuta. The treatment itself costs the same as at our spa, so a one-hour Balinese massage is IDR 189.000 in the spa and IDR 264.000 in your room. In the Seminyak area, two therapists add IDR 150.000. Staying in a private home, or outside Seminyak? See our [outcall and home service massage across Bali](/outcall-home-service-massage/).",
   },
   {
     question: "How can I pay for my in-room treatment?",
@@ -197,12 +197,12 @@ export default function VillaHotelMassagePage() {
         caption="Massage totals at a villa or hotel in the Seminyak area, fee included"
         columns={[{ name: "1 Hour" }, { name: "1.5 Hours" }, { name: "2 Hours" }]}
         rows={[
-          { label: "Balinese Massage", values: ["IDR 234.000", "IDR 314.000", "IDR 405.000"] },
-          { label: "Traditional Massage", values: ["IDR 244.000", "IDR 334.000", "IDR 414.000"] },
-          { label: "Deep Tissue Massage", values: ["IDR 344.000", "IDR 434.000", "IDR 593.000"] },
-          { label: "Sports Massage", values: ["IDR 344.000", "IDR 434.000", "Not offered"] },
-          { label: "Thai Massage", values: ["IDR 334.000", "IDR 454.000", "Not offered"] },
-          { label: "Lymphatic Massage", values: ["IDR 375.000", "IDR 515.000", "IDR 655.000"] },
+          { label: "Balinese Massage", values: ["IDR 264.000", "IDR 354.000", "IDR 434.000"] },
+          { label: "Traditional Massage", values: ["IDR 274.000", "IDR 364.000", "IDR 454.000"] },
+          { label: "Deep Tissue Massage", values: ["IDR 354.000", "IDR 484.000", "IDR 604.000"] },
+          { label: "Sports Massage", values: ["IDR 354.000", "IDR 484.000", "Not offered"] },
+          { label: "Thai Massage", values: ["IDR 374.000", "IDR 504.000", "Not offered"] },
+          { label: "Lymphatic Massage", values: ["IDR 404.000", "IDR 554.000", "IDR 704.000"] },
           { label: "Couple Balinese, for two", values: ["IDR 469.000", "IDR 629.000", "IDR 809.000"] },
           { label: "Couple traditional, for two", values: ["IDR 489.000", "IDR 669.000", "IDR 829.000"] },
           { label: "Couple deep tissue, for two", values: ["IDR 689.000", "IDR 869.000", "IDR 1.189.000"] },

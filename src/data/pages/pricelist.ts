@@ -42,7 +42,7 @@ export const pricelistPage = {
   seo: {
     title: "Massage Prices in Seminyak: Full Spa Menu | Spa Bali Moon",
     description:
-      "Every price at our Seminyak spa: Balinese massage from IDR 159.000, 30-minute massages from IDR 90.000, couples from IDR 319.000, and spa packages.",
+      "Every price at our Seminyak spa: Balinese massage from IDR 189.000, 30-minute massages from IDR 90.000, couples from IDR 319.000, and spa packages.",
   },
 
   banner: {
@@ -50,7 +50,7 @@ export const pricelistPage = {
     titleSpan: "Massage in Seminyak:",
     title: "Prices, Treatments & Packages",
     // The quick answer under the H1 (copy rewrite, 15 Oct).
-    text: "Massage at Spa Bali Moon in Seminyak starts at IDR 90.000 for 30 minutes. A one-hour Balinese massage is IDR 159.000 per person, and a couple's massage starts at IDR 319.000 for two. Open daily 9am–11pm at Jl. Pangkung Sari No. 30. Home service adds IDR 75.000 per therapist in the Seminyak area. All prices include tax.",
+    text: "Massage at Spa Bali Moon in Seminyak starts at IDR 90.000 for 30 minutes. A one-hour Balinese massage is IDR 189.000 per person, and a couple's massage starts at IDR 319.000 for two. Open daily 9am–11pm at Jl. Pangkung Sari No. 30. Home service adds IDR 75.000 per therapist in the Seminyak area. All prices include tax.",
     buttonText: "Book Now",
     image: "/images/banners/pricelist.webp",
     imagePosition: "70% 50%",
@@ -87,7 +87,7 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 250.000"
+              price: "IDR 269.000"
             }
           ],
           id: 1,
@@ -99,15 +99,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 199.000"
+              price: "IDR 239.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 339.000"
+              price: "IDR 349.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 439.000"
+              price: "IDR 459.000"
             }
           ],
           id: 2,
@@ -119,19 +119,19 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 159.000"
+              price: "IDR 189.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 239.000"
+              price: "IDR 279.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 330.000"
+              price: "IDR 359.000"
             },
             {
               time: "1 Hour Aloe Vera",
-              price: "IDR 195.000"
+              price: "IDR 229.000"
             }
           ],
           id: 5,
@@ -167,15 +167,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 350.000"
+              price: "IDR 389.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 520.000"
+              price: "IDR 569.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 695.000"
+              price: "IDR 739.000"
             }
           ],
           id: 12,
@@ -207,15 +207,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 269.000"
+              price: "IDR 279.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 359.000"
+              price: "IDR 409.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 518.000"
+              price: "IDR 529.000"
             }
           ],
           id: 13,
@@ -287,11 +287,11 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 199.000"
+              price: "IDR 289.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 399.000"
+              price: "IDR 549.000"
             }
           ],
           id: 18,
@@ -303,15 +303,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 250.000"
+              price: "IDR 269.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 380.000"
+              price: "IDR 389.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 495.000"
+              price: "IDR 509.000"
             }
           ],
           id: 19,
@@ -327,11 +327,11 @@ export const pricelistPage = {
             },
             {
               time: "1 Hour",
-              price: "IDR 159.000"
+              price: "IDR 169.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 239.000"
+              price: "IDR 249.000"
             },
             {
               time: "2 Hours",
@@ -347,15 +347,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 300.000"
+              price: "IDR 329.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 440.000"
+              price: "IDR 479.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 580.000"
+              price: "IDR 629.000"
             }
           ],
           id: 21,
@@ -367,15 +367,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 269.000"
+              price: "IDR 319.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 399.000"
+              price: "IDR 459.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 499.000"
+              price: "IDR 609.000"
             }
           ],
           children: [
@@ -427,11 +427,11 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 269.000"
+              price: "IDR 279.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 359.000"
+              price: "IDR 409.000"
             }
           ],
           id: 25,
@@ -443,19 +443,19 @@ export const pricelistPage = {
           options: [
             {
               time: "30 Minutes",
-              price: "IDR 90.000"
+              price: "IDR 109.000"
             },
             {
               time: "1 Hour",
-              price: "IDR 169.000"
+              price: "IDR 199.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 259.000"
+              price: "IDR 289.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 339.000"
+              price: "IDR 379.000"
             }
           ],
           id: 26,
@@ -467,15 +467,15 @@ export const pricelistPage = {
           options: [
             {
               time: "30 Minutes",
-              price: "IDR 133.000"
+              price: "IDR 169.000"
             },
             {
               time: "1 Hour",
-              price: "IDR 259.000"
+              price: "IDR 299.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 379.000"
+              price: "IDR 429.000"
             }
           ],
           id: 27,
@@ -487,15 +487,15 @@ export const pricelistPage = {
           options: [
             {
               time: "1 Hour",
-              price: "IDR 300.000"
+              price: "IDR 319.000"
             },
             {
               time: "1.5 Hours",
-              price: "IDR 440.000"
+              price: "IDR 459.000"
             },
             {
               time: "2 Hours",
-              price: "IDR 580.000"
+              price: "IDR 609.000"
             }
           ],
           id: 28,
@@ -1506,11 +1506,11 @@ export const pricelistPage = {
     items: [
     {
       question: "1. How much is a massage in Bali?",
-      answer: "At Spa Bali Moon in Seminyak, a massage starts at IDR 90.000 per person for 30 minutes. A 1-hour Balinese massage is IDR 159.000, and most 1-hour massages are IDR 159.000 to IDR 350.000 per person. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. All prices include tax, with nothing else to pay."
+      answer: "At Spa Bali Moon in Seminyak, a massage starts at IDR 90.000 per person for 30 minutes. A 1-hour Balinese massage is IDR 189.000, and most 1-hour massages are IDR 159.000 to IDR 389.000 per person. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. All prices include tax, with nothing else to pay."
     },
     {
       question: "2. How do I choose the right treatment?",
-      answer: "Start with what you want from your visit. At Spa Bali Moon, Balinese Massage (IDR 159.000 for 1 hour) is popular for general relaxation, while Sports Massage and Deep Tissue Massage (both IDR 269.000 for 1 hour) suit tight, tired muscles. Our team can also recommend a treatment based on how you feel."
+      answer: "Start with what you want from your visit. At Spa Bali Moon, Balinese Massage (IDR 189.000 for 1 hour) is popular for general relaxation, while Sports Massage and Deep Tissue Massage (both IDR 279.000 for 1 hour) suit tight, tired muscles. Our team can also recommend a treatment based on how you feel."
     },
     {
       question: "3. Can I combine several treatments into one visit?",
@@ -1534,7 +1534,7 @@ export const pricelistPage = {
     },
     {
       question: "8. What currency are the prices in?",
-      answer: "All prices at Spa Bali Moon are in Indonesian Rupiah (IDR), with a dot as the thousands separator. For example, IDR 159.000 is one hundred and fifty-nine thousand rupiah, the price of a one-hour Balinese massage. The same IDR prices apply at our Seminyak spa and for home service, plus the outcall fee."
+      answer: "All prices at Spa Bali Moon are in Indonesian Rupiah (IDR), with a dot as the thousands separator. For example, IDR 189.000 is one hundred and eighty-nine thousand rupiah, the price of a one-hour Balinese massage. The same IDR prices apply at our Seminyak spa and for home service, plus the outcall fee."
     },
     {
       question: "9. What is your cheapest treatment?",
@@ -1546,7 +1546,7 @@ export const pricelistPage = {
     },
     {
       question: "11. How much extra is home service?",
-      answer: "Spa Bali Moon home service costs an additional IDR 75.000 per therapist in Seminyak, Petitenget and Kerobokan, or IDR 150.000 in Canggu, North Kuta and Kuta, on top of the treatment price. Treatments cost the same as in-spa, so a one-hour Balinese massage is IDR 159.000 in the spa and IDR 234.000 at your villa in the Seminyak area. For a couple with two therapists in the Seminyak area, the fee is IDR 150.000 in total."
+      answer: "Spa Bali Moon home service costs an additional IDR 75.000 per therapist in Seminyak, Petitenget and Kerobokan, or IDR 150.000 in Canggu, North Kuta and Kuta, on top of the treatment price. Treatments cost the same as in-spa, so a one-hour Balinese massage is IDR 189.000 in the spa and IDR 264.000 at your villa in the Seminyak area. For a couple with two therapists in the Seminyak area, the fee is IDR 150.000 in total."
     },
     {
       question: "12. Which areas do you cover for outcall massage?",

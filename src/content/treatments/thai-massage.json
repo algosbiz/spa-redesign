@@ -24,7 +24,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "Thai massage is an oil-free massage that combines assisted stretching with firm pressure. Sessions are 30 minutes (IDR 133.000), 1 hour (IDR 259.000) or 1.5 hours (IDR 379.000) per person, at our spa or at your villa or hotel. It's a good choice after a long flight or when your body feels stiff.",
+        "text": "Thai massage is an oil-free massage that combines assisted stretching with firm pressure. Sessions are 30 minutes (IDR 169.000), 1 hour (IDR 299.000) or 1.5 hours (IDR 429.000) per person, at our spa or at your villa or hotel. It's a good choice after a long flight or when your body feels stiff.",
         "items": [
           {
             "label": "Treatment",
@@ -32,7 +32,7 @@
           },
           {
             "label": "Length and price",
-            "value": "Per person: 30 minutes IDR 133.000 · 1 hour IDR 259.000 · 1.5 hours IDR 379.000"
+            "value": "Per person: 30 minutes IDR 169.000 · 1 hour IDR 299.000 · 1.5 hours IDR 429.000"
           },
           {
             "label": "Packages",
@@ -185,7 +185,7 @@
                 "props": {
                   "sessions": [
                     {
-                      "price": "IDR 133.000",
+                      "price": "IDR 169.000",
                       "duration": "30 Minutes",
                       "details": [
                         "Focused stretching session",
@@ -194,7 +194,7 @@
                       ]
                     },
                     {
-                      "price": "IDR 259.000",
+                      "price": "IDR 299.000",
                       "duration": "1 Hour",
                       "details": [
                         "More complete body treatment",
@@ -203,7 +203,7 @@
                       ]
                     },
                     {
-                      "price": "IDR 379.000",
+                      "price": "IDR 429.000",
                       "duration": "1.5 Hours",
                       "details": [
                         "Extended full-body session",
@@ -417,7 +417,7 @@
               },
               {
                 "question": "How much does Thai massage cost in Seminyak?",
-                "answer": "IDR 133.000 for 30 minutes, IDR 259.000 for 1 hour and IDR 379.000 for 1.5 hours per person at Spa Bali Moon. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. Thai massage packages with a facial, manicure, cream bath or body scrub cost IDR 445.000 to IDR 609.000 per person."
+                "answer": "IDR 169.000 for 30 minutes, IDR 299.000 for 1 hour and IDR 429.000 for 1.5 hours per person at Spa Bali Moon. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. Thai massage packages with a facial, manicure, cream bath or body scrub cost IDR 445.000 to IDR 609.000 per person."
               },
               {
                 "question": "How long is a Thai massage?",

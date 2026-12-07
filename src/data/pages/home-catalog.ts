@@ -41,7 +41,7 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/aloeveramassage.webp",
     desc: "A cooling full-body massage with aloe vera that soothes sun-warmed skin.",
     options: [
-      { label: "1 Hour", price: "IDR 250.000" },
+      { label: "1 Hour", price: "IDR 269.000" },
     ],
   },
   {
@@ -52,9 +52,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/aromatherapymassage.webp",
     desc: "A gentle full-body massage combining essential oils with slow and calming movements.",
     options: [
-      { label: "1 Hour", price: "IDR 199.000" },
-      { label: "1.5 Hours", price: "IDR 339.000" },
-      { label: "2 Hours", price: "IDR 439.000" },
+      { label: "1 Hour", price: "IDR 239.000" },
+      { label: "1.5 Hours", price: "IDR 349.000" },
+      { label: "2 Hours", price: "IDR 459.000" },
     ],
   },
   {
@@ -113,10 +113,10 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/balinesemassage.webp",
     desc: "A calming full-body massage with steady pressure, gentle stretches, and aromatic oils.",
     options: [
-      { label: "1 Hour", price: "IDR 159.000" },
-      { label: "1.5 Hours", price: "IDR 239.000" },
-      { label: "2 Hours", price: "IDR 330.000" },
-      { label: "1 Hour with Aloe Vera", price: "IDR 195.000" },
+      { label: "1 Hour", price: "IDR 189.000" },
+      { label: "1.5 Hours", price: "IDR 279.000" },
+      { label: "2 Hours", price: "IDR 359.000" },
+      { label: "1 Hour with Aloe Vera", price: "IDR 229.000" },
     ],
   },
   {
@@ -160,9 +160,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/cellulitemassage.webp",
     desc: "A firm, targeted full-body massage that leaves the skin feeling smooth.",
     options: [
-      { label: "1 Hour", price: "IDR 350.000" },
-      { label: "1.5 Hours", price: "IDR 520.000" },
-      { label: "2 Hours", price: "IDR 695.000" },
+      { label: "1 Hour", price: "IDR 389.000" },
+      { label: "1.5 Hours", price: "IDR 569.000" },
+      { label: "2 Hours", price: "IDR 739.000" },
     ],
   },
   {
@@ -293,9 +293,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/deeptissuemassage.webp",
     desc: "A focused full-body massage using deeper pressure to ease knots and tight muscles.",
     options: [
-      { label: "1 Hour", price: "IDR 269.000" },
-      { label: "1.5 Hours", price: "IDR 359.000" },
-      { label: "2 Hours", price: "IDR 518.000" },
+      { label: "1 Hour", price: "IDR 279.000" },
+      { label: "1.5 Hours", price: "IDR 409.000" },
+      { label: "2 Hours", price: "IDR 529.000" },
     ],
   },
   {
@@ -423,8 +423,8 @@ export const catalog: CatalogItem[] = [
     desc: "A focused head massage that helps release built-up stress and quiet the mind.",
     options: [
       { label: "30 Minutes", price: "IDR 90.000" },
-      { label: "1 Hour", price: "IDR 159.000" },
-      { label: "1.5 Hours", price: "IDR 239.000" },
+      { label: "1 Hour", price: "IDR 169.000" },
+      { label: "1.5 Hours", price: "IDR 249.000" },
       { label: "2 Hours", price: "IDR 330.000" },
     ],
   },
@@ -436,8 +436,8 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/herbalmassage.webp",
     desc: "A comforting full-body massage with herbal ingredients for deep relaxation.",
     options: [
-      { label: "1 Hour", price: "IDR 199.000" },
-      { label: "2 Hours", price: "IDR 399.000" },
+      { label: "1 Hour", price: "IDR 289.000" },
+      { label: "2 Hours", price: "IDR 549.000" },
     ],
   },
   {
@@ -448,9 +448,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/hotstonemassage.webp",
     desc: "A soothing full-body massage using heated stones to warm and relax tired muscles.",
     options: [
-      { label: "1 Hour", price: "IDR 250.000" },
-      { label: "1.5 Hours", price: "IDR 380.000" },
-      { label: "2 Hours", price: "IDR 495.000" },
+      { label: "1 Hour", price: "IDR 269.000" },
+      { label: "1.5 Hours", price: "IDR 389.000" },
+      { label: "2 Hours", price: "IDR 509.000" },
     ],
   },
   {
@@ -461,9 +461,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/lymphaticmassage.webp",
     desc: "A gentle full-body massage with light, rhythmic strokes that leaves the body feeling lighter.",
     options: [
-      { label: "1 Hour", price: "IDR 300.000" },
-      { label: "1.5 Hours", price: "IDR 440.000" },
-      { label: "2 Hours", price: "IDR 580.000" },
+      { label: "1 Hour", price: "IDR 329.000" },
+      { label: "1.5 Hours", price: "IDR 479.000" },
+      { label: "2 Hours", price: "IDR 629.000" },
     ],
   },
   {
@@ -492,9 +492,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/organicwarmcandle.webp",
     desc: "Lukewarm wax from a natural shea butter candle, dripped onto your skin and massaged in.",
     options: [
-      { label: "1 Hour", price: "IDR 269.000" },
-      { label: "1.5 Hours", price: "IDR 399.000" },
-      { label: "2 Hours", price: "IDR 499.000" },
+      { label: "1 Hour", price: "IDR 319.000" },
+      { label: "1.5 Hours", price: "IDR 459.000" },
+      { label: "2 Hours", price: "IDR 609.000" },
     ],
   },
   {
@@ -518,8 +518,8 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/sportmassage.webp",
     desc: "A targeted full-body massage to ease sore, stiff muscles after sport or a long day.",
     options: [
-      { label: "1 Hour", price: "IDR 269.000" },
-      { label: "1.5 Hours", price: "IDR 359.000" },
+      { label: "1 Hour", price: "IDR 279.000" },
+      { label: "1.5 Hours", price: "IDR 409.000" },
     ],
   },
   {
@@ -530,9 +530,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/thaimassage.webp",
     desc: "An oil-free full-body massage combining assisted stretches and rhythmic pressure.",
     options: [
-      { label: "30 Minutes", price: "IDR 133.000" },
-      { label: "1 Hour", price: "IDR 259.000" },
-      { label: "1.5 Hours", price: "IDR 379.000" },
+      { label: "30 Minutes", price: "IDR 169.000" },
+      { label: "1 Hour", price: "IDR 299.000" },
+      { label: "1.5 Hours", price: "IDR 429.000" },
     ],
   },
   {
@@ -543,10 +543,10 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/traditionalmassage.webp",
     desc: "A firmer full-body massage using deeper pressure to release muscle tension.",
     options: [
-      { label: "30 Minutes", price: "IDR 90.000" },
-      { label: "1 Hour", price: "IDR 169.000" },
-      { label: "1.5 Hours", price: "IDR 259.000" },
-      { label: "2 Hours", price: "IDR 339.000" },
+      { label: "30 Minutes", price: "IDR 109.000" },
+      { label: "1 Hour", price: "IDR 199.000" },
+      { label: "1.5 Hours", price: "IDR 289.000" },
+      { label: "2 Hours", price: "IDR 379.000" },
     ],
   },
   {
@@ -557,9 +557,9 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/coconutoilmassage.webp",
     desc: "A nourishing full-body massage using pure coconut oil to promote deep relaxation.",
     options: [
-      { label: "1 Hour", price: "IDR 300.000" },
-      { label: "1.5 Hours", price: "IDR 440.000" },
-      { label: "2 Hours", price: "IDR 580.000" },
+      { label: "1 Hour", price: "IDR 319.000" },
+      { label: "1.5 Hours", price: "IDR 459.000" },
+      { label: "2 Hours", price: "IDR 609.000" },
     ],
   },
   {

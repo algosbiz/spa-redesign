@@ -76,14 +76,14 @@ const FAQ = [
   {
     question: "How much does a home service massage cost in Seminyak?",
     answer:
-      "The treatment price plus the home service fee: IDR 75.000 per therapist in Seminyak, Petitenget and Kerobokan, or IDR 150.000 in Canggu, North Kuta and Kuta. A 60-minute Balinese massage at your villa in Seminyak is IDR 159.000 + IDR 75.000 = IDR 234.000. Couples treatments use two therapists, so the fee doubles. See [home service prices](#home-service-prices).",
+      "The treatment price plus the home service fee: IDR 75.000 per therapist in Seminyak, Petitenget and Kerobokan, or IDR 150.000 in Canggu, North Kuta and Kuta. A 60-minute Balinese massage at your villa in Seminyak is IDR 189.000 + IDR 75.000 = IDR 264.000. Couples treatments use two therapists, so the fee doubles. See [home service prices](#home-service-prices).",
   },
   // Brand Radar, 23 Oct: ChatGPT's "outcall massage seminyak" answer quoted a
   // competitor's 90-minute price; the totals by length, ready to quote.
   {
     question: "How much is a 60, 90 or 120-minute massage at my villa?",
     answer:
-      "For a Balinese massage at your villa or hotel in the Seminyak area, per person: 60 minutes is IDR 159.000 + IDR 75.000 = IDR 234.000, 90 minutes IDR 239.000 + IDR 75.000 = IDR 314.000, and 120 minutes IDR 330.000 + IDR 75.000 = IDR 405.000. In Canggu, North Kuta and Kuta the home service fee is IDR 150.000 per therapist.",
+      "For a Balinese massage at your villa or hotel in the Seminyak area, per person: 60 minutes is IDR 189.000 + IDR 75.000 = IDR 264.000, 90 minutes IDR 279.000 + IDR 75.000 = IDR 354.000, and 120 minutes IDR 359.000 + IDR 75.000 = IDR 434.000. In Canggu, North Kuta and Kuta the home service fee is IDR 150.000 per therapist.",
   },
   // Copy rewrite, 15 Oct (kept: it is the page's one answer about how soon a therapist arrives).
   {
@@ -321,10 +321,10 @@ export default function OutcallPage() {
                     desc: "Designed to calm the body with steady pressure, gentle stretching, and aromatic oils.",
                     image: "/images/listmenu/balinesemassage.webp",
                     options: [
-                      { time: "1 Hour", price: "159.000" },
-                      { time: "1.5 Hours", price: "239.000" },
-                      { time: "2 Hours", price: "330.000" },
-                      { time: "1 Hour Aloe Vera", price: "195.000" },
+                      { time: "1 Hour", price: "189.000" },
+                      { time: "1.5 Hours", price: "279.000" },
+                      { time: "2 Hours", price: "359.000" },
+                      { time: "1 Hour Aloe Vera", price: "229.000" },
                     ],
                   },
                   {
@@ -358,9 +358,9 @@ export default function OutcallPage() {
                     desc: "Light, rhythmic strokes that leave the body feeling lighter and relaxed.",
                     image: "/images/listmenu/lymphaticmassage.webp",
                     options: [
-                      { time: "1 Hour", price: "300.000" },
-                      { time: "1.5 Hours", price: "440.000" },
-                      { time: "2 Hours", price: "580.000" },
+                      { time: "1 Hour", price: "329.000" },
+                      { time: "1.5 Hours", price: "479.000" },
+                      { time: "2 Hours", price: "629.000" },
                     ],
                   },
                   {
@@ -385,8 +385,8 @@ export default function OutcallPage() {
                     desc: "Targeted to ease sore, stiff muscles after sport or a long day.",
                     image: "/images/listmenu/sportmassage.webp",
                     options: [
-                      { time: "1 Hour", price: "269.000" },
-                      { time: "1.5 Hours", price: "359.000" },
+                      { time: "1 Hour", price: "279.000" },
+                      { time: "1.5 Hours", price: "409.000" },
                     ],
                   },
                   {
@@ -395,10 +395,10 @@ export default function OutcallPage() {
                     desc: "Focused on firmer pressure to help release muscle tension throughout the body.",
                     image: "/images/listmenu/traditionalmassage.webp",
                     options: [
-                      { time: "30 Minutes", price: "90.000" },
-                      { time: "1 Hour", price: "169.000" },
-                      { time: "1.5 Hours", price: "259.000" },
-                      { time: "2 Hours", price: "339.000" },
+                      { time: "30 Minutes", price: "109.000" },
+                      { time: "1 Hour", price: "199.000" },
+                      { time: "1.5 Hours", price: "289.000" },
+                      { time: "2 Hours", price: "379.000" },
                     ],
                   },
                   {
@@ -407,9 +407,9 @@ export default function OutcallPage() {
                     desc: "Performed without oil, combining assisted stretches and rhythmic pressure techniques.",
                     image: "/images/listmenu/thaimassage.webp",
                     options: [
-                      { time: "30 Minutes", price: "133.000" },
-                      { time: "1 Hour", price: "259.000" },
-                      { time: "1.5 Hours", price: "379.000" },
+                      { time: "30 Minutes", price: "169.000" },
+                      { time: "1 Hour", price: "299.000" },
+                      { time: "1.5 Hours", price: "429.000" },
                     ],
                   },
                 ],
@@ -422,7 +422,7 @@ export default function OutcallPage() {
                     name: "Aloe Vera Massage",
                     desc: "Using cooling aloe vera to soothe sun-warmed skin.",
                     image: "/images/listmenu/aloeveramassage.webp",
-                    options: [{ time: "1 Hour", price: "250.000" }],
+                    options: [{ time: "1 Hour", price: "269.000" }],
                   },
                   {
                     id: "massage-aromatherapy",
@@ -430,9 +430,9 @@ export default function OutcallPage() {
                     desc: "Essential oils combined with gentle movements promote calm and body relaxation.",
                     image: "/images/listmenu/aromatherapymassage.webp",
                     options: [
-                      { time: "1 Hour", price: "199.000" },
-                      { time: "1.5 Hours", price: "339.000" },
-                      { time: "2 Hours", price: "439.000" },
+                      { time: "1 Hour", price: "239.000" },
+                      { time: "1.5 Hours", price: "349.000" },
+                      { time: "2 Hours", price: "459.000" },
                     ],
                   },
                   {
@@ -441,10 +441,10 @@ export default function OutcallPage() {
                     desc: "Designed to calm the body with steady pressure, gentle stretching, and aromatic oils.",
                     image: "/images/listmenu/balinesemassage.webp",
                     options: [
-                      { time: "1 Hour", price: "159.000" },
-                      { time: "1.5 Hours", price: "239.000" },
-                      { time: "2 Hours", price: "330.000" },
-                      { time: "1 Hour Aloe Vera", price: "195.000" },
+                      { time: "1 Hour", price: "189.000" },
+                      { time: "1.5 Hours", price: "279.000" },
+                      { time: "2 Hours", price: "359.000" },
+                      { time: "1 Hour Aloe Vera", price: "229.000" },
                     ],
                   },
                   {
@@ -465,9 +465,9 @@ export default function OutcallPage() {
                     desc: "Targeting specific areas with firm strokes, leaving the skin feeling smooth.",
                     image: "/images/listmenu/cellulitemassage.webp",
                     options: [
-                      { time: "1 Hour", price: "350.000" },
-                      { time: "1.5 Hours", price: "520.000" },
-                      { time: "2 Hours", price: "695.000" },
+                      { time: "1 Hour", price: "389.000" },
+                      { time: "1.5 Hours", price: "569.000" },
+                      { time: "2 Hours", price: "739.000" },
                     ],
                   },
                   {
@@ -545,9 +545,9 @@ export default function OutcallPage() {
                     desc: "Focused on deeper pressure to ease knots and tight muscles.",
                     image: "/images/listmenu/deeptissuemassage.webp",
                     options: [
-                      { time: "1 Hour", price: "269.000" },
-                      { time: "1.5 Hours", price: "359.000" },
-                      { time: "2 Hours", price: "518.000" },
+                      { time: "1 Hour", price: "279.000" },
+                      { time: "1.5 Hours", price: "409.000" },
+                      { time: "2 Hours", price: "529.000" },
                     ],
                   },
                   {
@@ -601,8 +601,8 @@ export default function OutcallPage() {
                     image: "/images/listmenu/headmassage.webp",
                     options: [
                       { time: "30 Minutes", price: "90.000" },
-                      { time: "1 Hour", price: "159.000" },
-                      { time: "1.5 Hours", price: "239.000" },
+                      { time: "1 Hour", price: "169.000" },
+                      { time: "1.5 Hours", price: "249.000" },
                       { time: "2 Hours", price: "330.000" },
                     ],
                   },
@@ -612,8 +612,8 @@ export default function OutcallPage() {
                     desc: "Using herbal ingredients for a calm, relaxing massage.",
                     image: "/images/listmenu/herbalmassage.webp",
                     options: [
-                      { time: "1 Hour", price: "199.000" },
-                      { time: "2 Hours", price: "399.000" },
+                      { time: "1 Hour", price: "289.000" },
+                      { time: "2 Hours", price: "549.000" },
                     ],
                   },
                   {
@@ -622,9 +622,9 @@ export default function OutcallPage() {
                     desc: "Light, rhythmic strokes that leave the body feeling lighter and relaxed.",
                     image: "/images/listmenu/lymphaticmassage.webp",
                     options: [
-                      { time: "1 Hour", price: "300.000" },
-                      { time: "1.5 Hours", price: "440.000" },
-                      { time: "2 Hours", price: "580.000" },
+                      { time: "1 Hour", price: "329.000" },
+                      { time: "1.5 Hours", price: "479.000" },
+                      { time: "2 Hours", price: "629.000" },
                     ],
                   },
                   {
@@ -633,9 +633,9 @@ export default function OutcallPage() {
                     desc: "Our richest massage oil, at your villa: lukewarm wax from a 100% natural shea butter candle, dripped onto your skin and massaged in.",
                     image: "/images/listmenu/organicwarmcandle.webp",
                     options: [
-                      { time: "1 Hour", price: "269.000" },
-                      { time: "1.5 Hours", price: "399.000" },
-                      { time: "2 Hours", price: "499.000" },
+                      { time: "1 Hour", price: "319.000" },
+                      { time: "1.5 Hours", price: "459.000" },
+                      { time: "2 Hours", price: "609.000" },
                     ],
                   },
                   {
@@ -644,8 +644,8 @@ export default function OutcallPage() {
                     desc: "Targeted to ease sore, stiff muscles after sport or a long day.",
                     image: "/images/listmenu/sportmassage.webp",
                     options: [
-                      { time: "1 Hour", price: "269.000" },
-                      { time: "1.5 Hours", price: "359.000" },
+                      { time: "1 Hour", price: "279.000" },
+                      { time: "1.5 Hours", price: "409.000" },
                     ],
                   },
                   {
@@ -665,10 +665,10 @@ export default function OutcallPage() {
                     desc: "Focused on firmer pressure to help release muscle tension throughout the body.",
                     image: "/images/listmenu/traditionalmassage.webp",
                     options: [
-                      { time: "30 Minutes", price: "90.000" },
-                      { time: "1 Hour", price: "169.000" },
-                      { time: "1.5 Hours", price: "259.000" },
-                      { time: "2 Hours", price: "339.000" },
+                      { time: "30 Minutes", price: "109.000" },
+                      { time: "1 Hour", price: "199.000" },
+                      { time: "1.5 Hours", price: "289.000" },
+                      { time: "2 Hours", price: "379.000" },
                     ],
                   },
                   {
@@ -677,9 +677,9 @@ export default function OutcallPage() {
                     desc: "Performed without oil, combining assisted stretches and rhythmic pressure techniques.",
                     image: "/images/listmenu/thaimassage.webp",
                     options: [
-                      { time: "30 Minutes", price: "133.000" },
-                      { time: "1 Hour", price: "259.000" },
-                      { time: "1.5 Hours", price: "379.000" },
+                      { time: "30 Minutes", price: "169.000" },
+                      { time: "1 Hour", price: "299.000" },
+                      { time: "1.5 Hours", price: "429.000" },
                     ],
                   },
                   {
@@ -688,9 +688,9 @@ export default function OutcallPage() {
                     desc: "Using pure coconut oil to help nourish the skin and promote deep relaxation.",
                     image: "/images/listmenu/coconutoilmassage.webp",
                     options: [
-                      { time: "1 Hour", price: "300.000" },
-                      { time: "1.5 Hours", price: "440.000" },
-                      { time: "2 Hours", price: "580.000" },
+                      { time: "1 Hour", price: "319.000" },
+                      { time: "1.5 Hours", price: "459.000" },
+                      { time: "2 Hours", price: "609.000" },
                     ],
                   },
                   {
@@ -699,9 +699,9 @@ export default function OutcallPage() {
                     desc: "Using heated stones to warm and relax tired muscles.",
                     image: "/images/listmenu/hotstonemassage.webp",
                     options: [
-                      { time: "1 Hour", price: "250.000" },
-                      { time: "1.5 Hours", price: "380.000" },
-                      { time: "2 Hours", price: "495.000" },
+                      { time: "1 Hour", price: "269.000" },
+                      { time: "1.5 Hours", price: "389.000" },
+                      { time: "2 Hours", price: "509.000" },
                     ],
                   },
                 ],

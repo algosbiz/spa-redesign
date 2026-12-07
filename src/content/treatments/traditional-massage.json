@@ -24,7 +24,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "Traditional massage is a firm, hands-on massage that uses kneading and focused pressure to release muscle tension. Sessions are 30 minutes (IDR 90.000), 1 hour (IDR 169.000), 1.5 hours (IDR 259.000) or 2 hours (IDR 339.000) per person, at our spa or at your villa or hotel. At IDR 90.000, a 30-minute session shares our lowest massage price with the 30-minute back massage.",
+        "text": "Traditional massage is a firm, hands-on massage that uses kneading and focused pressure to release muscle tension. Sessions are 30 minutes (IDR 109.000), 1 hour (IDR 199.000), 1.5 hours (IDR 289.000) or 2 hours (IDR 379.000) per person, at our spa or at your villa or hotel. At IDR 109.000, a 30-minute session shares our lowest massage price with the 30-minute back massage.",
         "items": [
           {
             "label": "Treatment",
@@ -32,7 +32,7 @@
           },
           {
             "label": "Length and price",
-            "value": "Per person: 30 minutes IDR 90.000 · 1 hour IDR 169.000 · 1.5 hours IDR 259.000 · 2 hours IDR 339.000"
+            "value": "Per person: 30 minutes IDR 109.000 · 1 hour IDR 199.000 · 1.5 hours IDR 289.000 · 2 hours IDR 379.000"
           },
           {
             "label": "Where",
@@ -136,7 +136,7 @@
             "text": "Choose 30 minutes for one tense area, 1 hour for mild stiffness, or 1.5 to 2 hours to work through several tense areas and the full body.",
             "packages": [
               {
-                "price": "IDR 90.000",
+                "price": "IDR 109.000",
                 "name": "30 Minutes",
                 "treatments": [
                   "Quick relief for one tense area",
@@ -145,7 +145,7 @@
                 ]
               },
               {
-                "price": "IDR 169.000",
+                "price": "IDR 199.000",
                 "name": "1 Hour",
                 "treatments": [
                   "Mild muscle stiffness",
@@ -154,7 +154,7 @@
                 ]
               },
               {
-                "price": "IDR 259.000",
+                "price": "IDR 289.000",
                 "name": "1.5 Hours",
                 "treatments": [
                   "Multiple tension areas",
@@ -163,7 +163,7 @@
                 ]
               },
               {
-                "price": "IDR 339.000",
+                "price": "IDR 379.000",
                 "name": "2 Hours",
                 "treatments": [
                   "Deeper muscle comfort",
@@ -346,7 +346,7 @@
               },
               {
                 "question": "How is traditional massage different from Balinese massage?",
-                "answer": "Traditional massage usually uses firmer and more direct pressure for muscle release, while Balinese massage combines flowing strokes, stretching and relaxation-focused techniques. At Spa Bali Moon in Seminyak, 1 hour of traditional massage costs IDR 169.000 per person and 1 hour of Balinese massage IDR 159.000. Both are also available at your villa or hotel."
+                "answer": "Traditional massage usually uses firmer and more direct pressure for muscle release, while Balinese massage combines flowing strokes, stretching and relaxation-focused techniques. At Spa Bali Moon in Seminyak, 1 hour of traditional massage costs IDR 199.000 per person and 1 hour of Balinese massage IDR 189.000. Both are also available at your villa or hotel."
               },
               {
                 "question": "Is traditional massage painful?",
@@ -358,15 +358,15 @@
               },
               {
                 "question": "Should I choose traditional massage or deep tissue massage?",
-                "answer": "Choose traditional massage if you want firm full-body pressure and general muscle relief; deep tissue massage is more targeted toward deeper layers and specific long-term tension areas. At Spa Bali Moon in Seminyak, 1 hour costs IDR 169.000 per person for traditional massage and IDR 269.000 for deep tissue massage."
+                "answer": "Choose traditional massage if you want firm full-body pressure and general muscle relief; deep tissue massage is more targeted toward deeper layers and specific long-term tension areas. At Spa Bali Moon in Seminyak, 1 hour costs IDR 199.000 per person for traditional massage and IDR 279.000 for deep tissue massage."
               },
               {
                 "question": "How much does a traditional massage cost in Seminyak?",
-                "answer": "A traditional massage at Spa Bali Moon in Seminyak costs IDR 90.000 for 30 minutes, IDR 169.000 for 1 hour, IDR 259.000 for 1.5 hours and IDR 339.000 for 2 hours per person. The 30-minute session shares our lowest massage price with the 30-minute back massage. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area."
+                "answer": "A traditional massage at Spa Bali Moon in Seminyak costs IDR 109.000 for 30 minutes, IDR 199.000 for 1 hour, IDR 289.000 for 1.5 hours and IDR 379.000 for 2 hours per person. The 30-minute session shares our lowest massage price with the 30-minute back massage. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area."
               },
               {
                 "question": "How long does a traditional massage take?",
-                "answer": "A traditional massage at Spa Bali Moon in Seminyak takes 30 minutes (IDR 90.000), 1 hour (IDR 169.000), 1.5 hours (IDR 259.000) or 2 hours (IDR 339.000) per person."
+                "answer": "A traditional massage at Spa Bali Moon in Seminyak takes 30 minutes (IDR 109.000), 1 hour (IDR 199.000), 1.5 hours (IDR 289.000) or 2 hours (IDR 379.000) per person."
               },
               {
                 "question": "Can I have a traditional massage at my villa or hotel?",

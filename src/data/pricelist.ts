@@ -28,7 +28,7 @@
     pageSlug: "sunburn-massage",
     image: { src: "/images/listmenu/aloeveramassage.webp", alt: "Aloe Vera Massage", width: 630, height: 580 },
     options: [
-      { label: "1 Hour", price: 250_000 },
+      { label: "1 Hour", price: 269_000 },
     ],
     pricelistName: "Aloe Vera Massage",
     pricelistDescription: "A soothing massage that helps calm the skin, reduce irritation, and support gentle recovery after travel or sun exposure.",
@@ -43,9 +43,9 @@
     image: { src: "/images/listmenu/aromatherapymassage.webp", alt: "Aromatherapy Massage", width: 630, height: 580 },
     // PRICE-06: the live site changed these on 2026-09-25 (1.5 Hours 239K → 339K, 2 Hours 339K → 439K).
     options: [
-      { label: "1 Hour", price: 199_000 },
-      { label: "1.5 Hours", price: 339_000 },
-      { label: "2 Hours", price: 439_000 },
+      { label: "1 Hour", price: 239_000 },
+      { label: "1.5 Hours", price: 349_000 },
+      { label: "2 Hours", price: 459_000 },
     ],
     pricelistName: "Aromatherapy Massage",
     pricelistDescription: "A calming massage that uses essential oils and gentle strokes to ease tension and support circulation.",
@@ -60,10 +60,10 @@
     pageSlug: "balinese-massage",
     image: { src: "/images/listmenu/balinesemassage.webp", alt: "Balinese Massage", width: 630, height: 580 },
     options: [
-      { label: "1 Hour", price: 159_000 },
-      { label: "1.5 Hours", price: 239_000 },
-      { label: "2 Hours", price: 330_000 },
-      { label: "1 Hour Aloe Vera", price: 195_000, homeLabel: "1 Hour with Aloe Vera" },
+      { label: "1 Hour", price: 189_000 },
+      { label: "1.5 Hours", price: 279_000 },
+      { label: "2 Hours", price: 359_000 },
+      { label: "1 Hour Aloe Vera", price: 229_000, homeLabel: "1 Hour with Aloe Vera" },
     ],
     pricelistName: "Balinese Massage - Relaxing",
     pricelistDescription: "A holistic massage that combines flowing movements, gentle stretches, and aromatherapy to encourage deep relaxation.",
@@ -96,9 +96,9 @@
     image: { src: "/images/listmenu/cellulitemassage.webp", alt: "Cellulite Massage", width: 630, height: 580 },
     // PRICE-06: the live site changed these on 2026-09-25 (1.5 Hours 450K → 520K, new 2 Hours 695K).
     options: [
-      { label: "1 Hour", price: 350_000 },
-      { label: "1.5 Hours", price: 520_000 },
-      { label: "2 Hours", price: 695_000 },
+      { label: "1 Hour", price: 389_000 },
+      { label: "1.5 Hours", price: 569_000 },
+      { label: "2 Hours", price: 739_000 },
     ],
     pricelistName: "Cellulite Massage",
     pricelistDescription: "A targeted massage that helps stimulate circulation and support firmer-looking skin.",
@@ -138,9 +138,9 @@
     pageSlug: "deep-tissue-massage",
     image: { src: "/images/listmenu/deeptissuemassage.webp", alt: "Deep Tissue Massage", width: 630, height: 580 },
     options: [
-      { label: "1 Hour", price: 269_000 },
-      { label: "1.5 Hours", price: 359_000 },
-      { label: "2 Hours", price: 518_000 }, // added 24 Oct (owner)
+      { label: "1 Hour", price: 279_000 },
+      { label: "1.5 Hours", price: 409_000 },
+      { label: "2 Hours", price: 529_000 }, // added 24 Oct (owner)
     ],
     pricelistName: "Deep Tissue Massage",
     pricelistDescription: "A therapeutic massage that uses deeper pressure to ease muscle stiffness and release tension.",
@@ -204,8 +204,8 @@
     category: "massage",
     image: { src: "/images/listmenu/herbalmassage.webp", alt: "Herbal Massage", width: 630, height: 580 },
     options: [
-      { label: "1 Hour", price: 199_000 },
-      { label: "2 Hours", price: 399_000 },
+      { label: "1 Hour", price: 289_000 },
+      { label: "2 Hours", price: 549_000 },
     ],
     pricelistName: "Herbal Massage",
     pricelistDescription: "A comforting massage using herbal techniques to support relaxation, circulation, and muscle relief.",
@@ -221,9 +221,9 @@
     image: { src: "/images/listmenu/hotstonemassage.webp", alt: "Hot Stone Massage", width: 630, height: 580 },
     // PRICE-06: the live site changed these on 2026-09-25 (1.5 Hours 370K → 380K, 2 Hours 439K → 495K).
     options: [
-      { label: "1 Hour", price: 250_000 },
-      { label: "1.5 Hours", price: 380_000 },
-      { label: "2 Hours", price: 495_000 },
+      { label: "1 Hour", price: 269_000 },
+      { label: "1.5 Hours", price: 389_000 },
+      { label: "2 Hours", price: 509_000 },
     ],
     pricelistName: "Hot Stone Massage",
     pricelistDescription: "A soothing massage using heated basalt stones to relax muscles and encourage circulation.",
@@ -240,8 +240,8 @@
     options: [
       // Added 24 Oct (owner): the 30-minute head massage from the packages, on every menu.
       { label: "30 Minutes", price: 90_000 },
-      { label: "1 Hour", price: 159_000 },
-      { label: "1.5 Hours", price: 239_000 },
+      { label: "1 Hour", price: 169_000 },
+      { label: "1.5 Hours", price: 249_000 },
       { label: "2 Hours", price: 330_000 },
     ],
     pricelistName: "Head Massage",
@@ -257,9 +257,9 @@
     pageSlug: "lymphatic-drainage-massage",
     image: { src: "/images/listmenu/lymphaticmassage.webp", alt: "Lymphatic Massage", width: 630, height: 580 },
     options: [
-      { label: "1 Hour", price: 300_000 },
-      { label: "1.5 Hours", price: 440_000 },
-      { label: "2 Hours", price: 580_000 },
+      { label: "1 Hour", price: 329_000 },
+      { label: "1.5 Hours", price: 479_000 },
+      { label: "2 Hours", price: 629_000 },
     ],
     pricelistName: "Lymphatic Massage",
     pricelistDescription: "A gentle massage that supports natural drainage, circulation, and overall body balance.",
@@ -281,19 +281,19 @@
     options: [
       {
         label: "1 Hour",
-        price: 269_000,
+        price: 319_000,
         homeServiceLabel: "1 Hour",
         homeLabel: "1 Hour",
       },
       {
         label: "1.5 Hours",
-        price: 399_000,
+        price: 459_000,
         homeServiceLabel: "1.5 Hours",
         homeLabel: "1.5 Hours",
       },
       {
         label: "2 Hours",
-        price: 499_000,
+        price: 609_000,
         homeServiceLabel: "2 Hours",
         homeLabel: "2 Hours",
       },
@@ -361,8 +361,8 @@
     pageSlug: "sport-massage",
     image: { src: "/images/listmenu/sportmassage.webp", alt: "Sports Massage", width: 630, height: 580 },
     options: [
-      { label: "1 Hour", price: 269_000 },
-      { label: "1.5 Hours", price: 359_000 },
+      { label: "1 Hour", price: 279_000 },
+      { label: "1.5 Hours", price: 409_000 },
     ],
     pricelistName: "Sport Massage",
     pricelistDescription: "A focused massage designed to relieve muscle tightness and support mobility.",
@@ -378,10 +378,10 @@
     pageSlug: "traditional-massage",
     image: { src: "/images/listmenu/traditionalmassage.webp", alt: "Traditional Massage", width: 630, height: 580 },
     options: [
-      { label: "30 Minutes", price: 90_000 },
-      { label: "1 Hour", price: 169_000 },
-      { label: "1.5 Hours", price: 259_000 },
-      { label: "2 Hours", price: 339_000 },
+      { label: "30 Minutes", price: 109_000 },
+      { label: "1 Hour", price: 199_000 },
+      { label: "1.5 Hours", price: 289_000 },
+      { label: "2 Hours", price: 379_000 },
     ],
     pricelistName: "Traditional Massage - Strong",
     pricelistDescription: "A firmer massage using deeper pressure for a more intense muscle release.",
@@ -396,9 +396,9 @@
     pageSlug: "thai-massage",
     image: { src: "/images/listmenu/thaimassage.webp", alt: "Thai Massage", width: 630, height: 580 },
     options: [
-      { label: "30 Minutes", price: 133_000 },
-      { label: "1 Hour", price: 259_000 },
-      { label: "1.5 Hours", price: 379_000 },
+      { label: "30 Minutes", price: 169_000 },
+      { label: "1 Hour", price: 299_000 },
+      { label: "1.5 Hours", price: 429_000 },
     ],
     pricelistName: "Thai Massage",
     pricelistDescription: "A traditional oil-free massage using assisted stretches and deep pressure techniques.",
@@ -418,9 +418,9 @@
       height: 580,
     },
     options: [
-      { label: "1 Hour", price: 300_000 },
-      { label: "1.5 Hours", price: 440_000 },
-      { label: "2 Hours", price: 580_000 },
+      { label: "1 Hour", price: 319_000 },
+      { label: "1.5 Hours", price: 459_000 },
+      { label: "2 Hours", price: 609_000 },
     ],
     pricelistName: "Virgin Cold-Press Coconut Oil Massage",
     pricelistDescription: "A nourishing massage using pure coconut oil to relax muscles and soften the skin.",

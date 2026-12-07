@@ -14,7 +14,7 @@ const balineseMassage: Treatment = {
   cardImage: { src: "/images/treatments/cards/balinesemassage.webp", alt: "Balinese Massage", width: 630, height: 580 },
   seo: {
     title: "Balinese Massage in Seminyak, Bali | Spa Bali Moon",
-    description: "Long, flowing strokes, gentle stretches and warm aromatic oils. Balinese massage in Seminyak from IDR 159.000 for 1 hour, at our spa or your villa.",
+    description: "Long, flowing strokes, gentle stretches and warm aromatic oils. Balinese massage in Seminyak from IDR 189.000 for 1 hour, at our spa or your villa.",
   },
   hero: {
     eyebrow: "Ancient Healing",

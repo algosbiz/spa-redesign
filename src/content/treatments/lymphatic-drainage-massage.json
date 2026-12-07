@@ -24,7 +24,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "Lymphatic drainage massage is a slow, very light massage that follows the body's lymph pathways. Here in Seminyak, sessions are 1, 1.5 or 2 hours from IDR 300.000, at our spa or at your villa or hotel. It's often chosen after a long flight, when legs or ankles feel heavy or puffy.",
+        "text": "Lymphatic drainage massage is a slow, very light massage that follows the body's lymph pathways. Here in Seminyak, sessions are 1, 1.5 or 2 hours from IDR 329.000, at our spa or at your villa or hotel. It's often chosen after a long flight, when legs or ankles feel heavy or puffy.",
         "items": [
           {
             "label": "Treatment",
@@ -32,7 +32,7 @@
           },
           {
             "label": "Length and price",
-            "value": "Per person: 1 hour IDR 300.000 · 1.5 hours IDR 440.000 · 2 hours IDR 580.000"
+            "value": "Per person: 1 hour IDR 329.000 · 1.5 hours IDR 479.000 · 2 hours IDR 629.000"
           },
           {
             "label": "Where",
@@ -170,10 +170,10 @@
             ],
             "subTitle": "",
             "title": "Lymphatic Drainage Massage Prices",
-            "text": "A lymphatic drainage massage is 1 hour (IDR 300.000), 1.5 hours (IDR 440.000) or 2 hours (IDR 580.000) per person, all with the same technique. One hour suits a first session or mild heaviness after a flight; with 1.5 or 2 hours your therapist has more time across the whole body, with extra time for the legs and ankles.",
+            "text": "A lymphatic drainage massage is 1 hour (IDR 329.000), 1.5 hours (IDR 479.000) or 2 hours (IDR 629.000) per person, all with the same technique. One hour suits a first session or mild heaviness after a flight; with 1.5 or 2 hours your therapist has more time across the whole body, with extra time for the legs and ankles.",
             "packages": [
               {
-                "price": "IDR 300.000",
+                "price": "IDR 329.000",
                 "name": "1 Hour",
                 "treatments": [
                   "First lymphatic massage",
@@ -182,7 +182,7 @@
                 ]
               },
               {
-                "price": "IDR 440.000",
+                "price": "IDR 479.000",
                 "name": "1.5 Hours",
                 "treatments": [
                   "Full-body lymphatic drainage",
@@ -191,7 +191,7 @@
                 ]
               },
               {
-                "price": "IDR 580.000",
+                "price": "IDR 629.000",
                 "name": "2 Hours",
                 "treatments": [
                   "Unhurried full-body session",
@@ -385,10 +385,10 @@
           {
             "label": "Price for 1 hour",
             "values": [
-              "IDR 300.000",
-              "IDR 159.000",
-              "IDR 269.000",
-              "IDR 350.000"
+              "IDR 329.000",
+              "IDR 189.000",
+              "IDR 279.000",
+              "IDR 389.000"
             ]
           }
         ]
@@ -566,21 +566,21 @@
             "label": "With a Tea Tree Facial",
             "values": [
               "A 1-hour facial with an argan oil lymphatic facial massage, for oily or blemish-prone skin",
-              "IDR 496.000"
+              "IDR 525.000"
             ]
           },
           {
             "label": "With foot reflexology",
             "values": [
               "30 minutes of thumb and finger pressure on the feet",
-              "IDR 399.000"
+              "IDR 428.000"
             ]
           },
           {
             "label": "With a body scrub",
             "values": [
               "An exfoliating scrub in a scent you choose",
-              "IDR 469.000"
+              "IDR 498.000"
             ]
           }
         ]
@@ -682,25 +682,25 @@
           {
             "label": "1 hour",
             "values": [
-              "IDR 300.000",
-              "IDR 375.000",
-              "IDR 450.000"
+              "IDR 329.000",
+              "IDR 404.000",
+              "IDR 479.000"
             ]
           },
           {
             "label": "1.5 hours",
             "values": [
-              "IDR 440.000",
-              "IDR 515.000",
-              "IDR 590.000"
+              "IDR 479.000",
+              "IDR 554.000",
+              "IDR 629.000"
             ]
           },
           {
             "label": "2 hours",
             "values": [
-              "IDR 580.000",
-              "IDR 655.000",
-              "IDR 730.000"
+              "IDR 629.000",
+              "IDR 704.000",
+              "IDR 779.000"
             ]
           }
         ]
@@ -762,7 +762,7 @@
             "items": [
               {
                 "question": "How much does a lymphatic drainage massage cost in Seminyak?",
-                "answer": "A lymphatic drainage massage costs IDR 300.000 for 1 hour, IDR 440.000 for 1.5 hours and IDR 580.000 for 2 hours, per person. At your villa or hotel, add IDR 75.000 per therapist in Seminyak, Petitenget and Kerobokan, or IDR 150.000 in Canggu, North Kuta and Kuta. All prices include tax, with nothing else to pay."
+                "answer": "A lymphatic drainage massage costs IDR 329.000 for 1 hour, IDR 479.000 for 1.5 hours and IDR 629.000 for 2 hours, per person. At your villa or hotel, add IDR 75.000 per therapist in Seminyak, Petitenget and Kerobokan, or IDR 150.000 in Canggu, North Kuta and Kuta. All prices include tax, with nothing else to pay."
               },
               {
                 "question": "Can a lymphatic massage help with swollen legs after travelling?",

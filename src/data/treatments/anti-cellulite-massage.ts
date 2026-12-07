@@ -14,7 +14,7 @@ const antiCelluliteMassage: Treatment = {
   cardImage: { src: "/images/treatments/cards/cellulitemassage-warm.webp", alt: "Cellulite Massage", width: 630, height: 580 },
   seo: {
     title: "Cellulite Massage in Seminyak, Bali | Spa Bali Moon",
-    description: "A firm, targeted massage on thighs, hips and abdomen that can smooth the look of skin over regular sessions. From IDR 350.000 for 1 hour in Seminyak.",
+    description: "A firm, targeted massage on thighs, hips and abdomen that can smooth the look of skin over regular sessions. From IDR 389.000 for 1 hour in Seminyak.",
   },
   hero: {
     eyebrow: "Body Contouring",
