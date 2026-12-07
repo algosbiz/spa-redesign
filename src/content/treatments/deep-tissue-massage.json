@@ -25,7 +25,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "Deep tissue massage is a firm, slow massage that works deeper into tight muscles. Sessions are 1 hour (IDR 269.000), 1.5 hours (IDR 359.000) or 2 hours (IDR 518.000) per person, at our spa or at your villa or hotel. Your therapist adjusts the pressure to your feedback, so it should feel intense but stay within your comfort.",
+        "text": "Deep tissue massage is a firm, slow massage that works deeper into tight muscles. Sessions are 1 hour (IDR 279.000), 1.5 hours (IDR 409.000) or 2 hours (IDR 529.000) per person, at our spa or at your villa or hotel. Your therapist adjusts the pressure to your feedback, so it should feel intense but stay within your comfort.",
         "items": [
           {
             "label": "Treatment",
@@ -33,7 +33,7 @@
           },
           {
             "label": "Length and price",
-            "value": "Per person: 1 hour IDR 269.000 · 1.5 hours IDR 359.000 · 2 hours IDR 518.000"
+            "value": "Per person: 1 hour IDR 279.000 · 1.5 hours IDR 409.000 · 2 hours IDR 529.000"
           },
           {
             "label": "Where",
@@ -144,10 +144,10 @@
             ],
             "subTitle": "",
             "title": "Deep Tissue Massage Prices",
-            "text": "A deep tissue massage is 1 hour (IDR 269.000), 1.5 hours (IDR 359.000) or 2 hours (IDR 518.000) per person. One hour suits the neck, shoulders or back; with 1.5 or 2 hours your therapist has time for several tight areas or the whole body.",
+            "text": "A deep tissue massage is 1 hour (IDR 279.000), 1.5 hours (IDR 409.000) or 2 hours (IDR 529.000) per person. One hour suits the neck, shoulders or back; with 1.5 or 2 hours your therapist has time for several tight areas or the whole body.",
             "packages": [
               {
-                "price": "IDR 269.000",
+                "price": "IDR 279.000",
                 "name": "1 Hour",
                 "treatments": [
                   "Neck, shoulder, or back tension",
@@ -156,7 +156,7 @@
                 ]
               },
               {
-                "price": "IDR 359.000",
+                "price": "IDR 409.000",
                 "name": "1.5 Hours",
                 "treatments": [
                   "Multiple areas with muscle tightness",
@@ -165,7 +165,7 @@
                 ]
               },
               {
-                "price": "IDR 518.000",
+                "price": "IDR 529.000",
                 "name": "2 Hours",
                 "treatments": [
                   "Full-body deep tissue work",
@@ -299,28 +299,28 @@
           {
             "label": "Price for 1 hour",
             "values": [
-              "IDR 269.000",
-              "IDR 269.000",
-              "IDR 169.000",
-              "IDR 159.000"
+              "IDR 279.000",
+              "IDR 279.000",
+              "IDR 199.000",
+              "IDR 189.000"
             ]
           },
           {
             "label": "Price for 1.5 hours",
             "values": [
-              "IDR 359.000",
-              "IDR 359.000",
-              "IDR 259.000",
-              "IDR 239.000"
+              "IDR 409.000",
+              "IDR 409.000",
+              "IDR 289.000",
+              "IDR 279.000"
             ]
           },
           {
             "label": "Price for 2 hours",
             "values": [
-              "IDR 518.000",
+              "IDR 529.000",
               "Not offered",
-              "IDR 339.000",
-              "IDR 330.000"
+              "IDR 379.000",
+              "IDR 359.000"
             ]
           }
         ]
@@ -498,7 +498,7 @@
               },
               {
                 "question": "How much does a deep tissue massage cost in Seminyak?",
-                "answer": "A deep tissue massage costs IDR 269.000 for 1 hour, IDR 359.000 for 1.5 hours and IDR 518.000 for 2 hours, per person. Home service adds IDR 75.000 per therapist in the Seminyak area. For two people, a [couples deep tissue massage](/seminyak/couple-spa/) costs IDR 539.000 for 1 hour, IDR 719.000 for 1.5 hours or IDR 1.039.000 for 2 hours."
+                "answer": "A deep tissue massage costs IDR 279.000 for 1 hour, IDR 409.000 for 1.5 hours and IDR 529.000 for 2 hours, per person. Home service adds IDR 75.000 per therapist in the Seminyak area. For two people, a [couples deep tissue massage](/seminyak/couple-spa/) costs IDR 539.000 for 1 hour, IDR 719.000 for 1.5 hours or IDR 1.039.000 for 2 hours."
               },
               {
                 "question": "Which is better, deep tissue or Balinese massage?",

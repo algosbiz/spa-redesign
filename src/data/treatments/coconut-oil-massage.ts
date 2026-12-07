@@ -20,7 +20,7 @@ const coconutOilMassage: Treatment = {
   },
   seo: {
     title: "Virgin Coconut Oil Massage in Seminyak | Spa Bali Moon",
-    description: "Cold-pressed virgin coconut oil keeps skin soft while your muscles relax. A full-body massage in Seminyak from IDR 300.000, at our spa or your villa.",
+    description: "Cold-pressed virgin coconut oil keeps skin soft while your muscles relax. A full-body massage in Seminyak from IDR 319.000, at our spa or your villa.",
   },
   hero: {
     eyebrow: "Natural Nourishment",

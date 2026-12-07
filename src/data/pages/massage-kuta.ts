@@ -11,7 +11,7 @@ export const kutaPage: LandingPage = {
   seo: {
     // Copy rewrite, 15 Oct: the spa is in Seminyak; in Kuta it comes to you.
     title: "Kuta Outcall Massage at Your Hotel or Villa | Spa Bali Moon",
-    description: "A therapist from our Seminyak spa comes to your Kuta hotel or villa with oils and linen. Balinese massage from IDR 159.000, plus IDR 150.000 travel.",
+    description: "A therapist from our Seminyak spa comes to your Kuta hotel or villa with oils and linen. Balinese massage from IDR 189.000, plus IDR 150.000 travel.",
   },
   hero: {
     eyebrow: "After a Day in the Sun",

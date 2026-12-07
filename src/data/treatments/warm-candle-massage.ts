@@ -18,7 +18,7 @@ const warmCandleMassage: Treatment = {
   seo: {
     title: "Warm Candle Massage in Seminyak, Bali | Spa Bali Moon",
     description:
-      "A natural shea butter candle, its warm wax dripped onto your skin and massaged in as a rich oil. Warm candle massage in Seminyak from IDR 269.000.",
+      "A natural shea butter candle, its warm wax dripped onto your skin and massaged in as a rich oil. Warm candle massage in Seminyak from IDR 319.000.",
   },
   hero: {
     eyebrow: "Natural Shea Butter",

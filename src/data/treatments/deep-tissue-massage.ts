@@ -14,7 +14,7 @@ const deepTissueMassage: Treatment = {
   cardImage: { src: "/images/treatments/cards/deeptissuemassage.webp", alt: "Deep Tissue Massage", width: 630, height: 580 },
   seo: {
     title: "Deep Tissue Massage Seminyak & Bali | Spa Bali Moon",
-    description: "Slow, firm pressure into tight muscles, adjusted to what feels right for you. Deep tissue massage in Seminyak from IDR 269.000 for 1 hour.",
+    description: "Slow, firm pressure into tight muscles, adjusted to what feels right for you. Deep tissue massage in Seminyak from IDR 279.000 for 1 hour.",
   },
   hero: {
     eyebrow: "Muscle Recovery",

@@ -15,7 +15,7 @@ const hotStoneMassage: Treatment = {
   cardImage: { src: "/images/treatments/cards/hotstonemassage.webp", alt: "Hot Stone Massage", width: 630, height: 580 },
   seo: {
     title: "Hot Stone Massage in Seminyak, Bali | Spa Bali Moon",
-    description: "Warm basalt stones ease tight muscles as your therapist massages. Hot stone massage in Seminyak from IDR 250.000 for 1 hour, at our spa or your villa.",
+    description: "Warm basalt stones ease tight muscles as your therapist massages. Hot stone massage in Seminyak from IDR 269.000 for 1 hour, at our spa or your villa.",
   },
   hero: {
     eyebrow: "Warm Stone Therapy",

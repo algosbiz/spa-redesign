@@ -33,7 +33,7 @@ const FAQ = [
   {
     question: "How long do massage sessions usually last?",
     answer:
-      "Massage sessions at Spa Bali Moon run from 30 minutes to 2 hours, depending on the treatment. Balinese massage, for example, is available for 1, 1.5 or 2 hours (IDR 159.000, IDR 239.000 and IDR 330.000 per person). In Kuta, where our therapists come to you, outcall adds IDR 150.000 per therapist.",
+      "Massage sessions at Spa Bali Moon run from 30 minutes to 2 hours, depending on the treatment. Balinese massage, for example, is available for 1, 1.5 or 2 hours (IDR 189.000, IDR 279.000 and IDR 359.000 per person). In Kuta, where our therapists come to you, outcall adds IDR 150.000 per therapist.",
   },
   {
     question: "Can I combine a massage with another spa treatment?",
@@ -49,7 +49,7 @@ const FAQ = [
   {
     question: "How much does a massage in Kuta cost?",
     answer:
-      "A Spa Bali Moon outcall massage in Kuta costs the same as in our Seminyak spa, plus IDR 150.000 per therapist. A one-hour Balinese massage is IDR 159.000 per person, and traditional massage starts at IDR 90.000 for 30 minutes. For locations further out, we confirm any extra travel cost on WhatsApp before you book.",
+      "A Spa Bali Moon outcall massage in Kuta costs the same as in our Seminyak spa, plus IDR 150.000 per therapist. A one-hour Balinese massage is IDR 189.000 per person, and traditional massage starts at IDR 109.000 for 30 minutes. For locations further out, we confirm any extra travel cost on WhatsApp before you book.",
   },
 ];
 

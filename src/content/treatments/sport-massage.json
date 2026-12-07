@@ -25,7 +25,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "Sports massage is a targeted massage for tight muscles after exercise, surfing or active travel. Sessions are 1 hour (IDR 269.000) or 1.5 hours (IDR 359.000) per person, at our spa or at your villa or hotel. It uses firmer pressure than a relaxation massage, focused on the areas you've been working hardest.",
+        "text": "Sports massage is a targeted massage for tight muscles after exercise, surfing or active travel. Sessions are 1 hour (IDR 279.000) or 1.5 hours (IDR 409.000) per person, at our spa or at your villa or hotel. It uses firmer pressure than a relaxation massage, focused on the areas you've been working hardest.",
         "items": [
           {
             "label": "Treatment",
@@ -33,7 +33,7 @@
           },
           {
             "label": "Length and price",
-            "value": "Per person: 1 hour IDR 269.000 · 1.5 hours IDR 359.000"
+            "value": "Per person: 1 hour IDR 279.000 · 1.5 hours IDR 409.000"
           },
           {
             "label": "Where",
@@ -157,10 +157,10 @@
             ],
             "subTitle": "",
             "title": "Sports Massage Prices",
-            "text": "A sports massage is IDR 269.000 for 1 hour or IDR 359.000 for 1.5 hours per person. Choose 1 hour for one or two problem areas after a workout, or 1.5 hours for full-body recovery across several muscle groups.",
+            "text": "A sports massage is IDR 279.000 for 1 hour or IDR 409.000 for 1.5 hours per person. Choose 1 hour for one or two problem areas after a workout, or 1.5 hours for full-body recovery across several muscle groups.",
             "packages": [
               {
-                "price": "IDR 269.000",
+                "price": "IDR 279.000",
                 "name": "1 Hour",
                 "treatments": [
                   "Targeted muscle tension",
@@ -169,7 +169,7 @@
                 ]
               },
               {
-                "price": "IDR 359.000",
+                "price": "IDR 409.000",
                 "name": "1.5 Hours",
                 "treatments": [
                   "Full-body recovery",
@@ -425,17 +425,17 @@
           {
             "label": "1 hour",
             "values": [
-              "IDR 269.000",
-              "IDR 344.000",
-              "IDR 419.000"
+              "IDR 279.000",
+              "IDR 354.000",
+              "IDR 429.000"
             ]
           },
           {
             "label": "1.5 hours",
             "values": [
-              "IDR 359.000",
-              "IDR 434.000",
-              "IDR 509.000"
+              "IDR 409.000",
+              "IDR 484.000",
+              "IDR 559.000"
             ]
           }
         ]
@@ -471,7 +471,7 @@
               },
               {
                 "question": "How is a sports massage different from a deep tissue massage?",
-                "answer": "Both techniques may use firm pressure, but their purpose is different. A sports massage focuses more on recovery, mobility, and the physical demands of an active lifestyle, while a deep tissue massage focuses on releasing deeper areas of long-term muscle tension. At Spa Bali Moon, both cost IDR 269.000 for 1 hour or IDR 359.000 for 1.5 hours per person."
+                "answer": "Both techniques may use firm pressure, but their purpose is different. A sports massage focuses more on recovery, mobility, and the physical demands of an active lifestyle, while a deep tissue massage focuses on releasing deeper areas of long-term muscle tension. At Spa Bali Moon, both cost IDR 279.000 for 1 hour or IDR 409.000 for 1.5 hours per person."
               },
               {
                 "question": "Should I get a sports massage before or after exercise?",
@@ -487,11 +487,11 @@
               },
               {
                 "question": "How much does a sports massage cost in Seminyak?",
-                "answer": "IDR 269.000 for 1 hour and IDR 359.000 for 1.5 hours per person at Spa Bali Moon. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. You can pay by Visa, Mastercard or cash, and book your sports massage on WhatsApp, +62 878-6317-5144, daily from 9am to 11pm."
+                "answer": "IDR 279.000 for 1 hour and IDR 409.000 for 1.5 hours per person at Spa Bali Moon. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. You can pay by Visa, Mastercard or cash, and book your sports massage on WhatsApp, +62 878-6317-5144, daily from 9am to 11pm."
               },
               {
                 "question": "How long is a sports massage, and which length should I choose?",
-                "answer": "Sessions run 1 hour (IDR 269.000) or 1.5 hours (IDR 359.000) per person at Spa Bali Moon. One hour suits focused recovery on specific areas, such as post-workout tension. Choose 1.5 hours if you want full-body recovery across several muscle groups, with more time for deeper relaxation after exercise, surfing or active travel."
+                "answer": "Sessions run 1 hour (IDR 279.000) or 1.5 hours (IDR 409.000) per person at Spa Bali Moon. One hour suits focused recovery on specific areas, such as post-workout tension. Choose 1.5 hours if you want full-body recovery across several muscle groups, with more time for deeper relaxation after exercise, surfing or active travel."
               },
               {
                 "question": "Can I have a sports massage at my villa or hotel?",

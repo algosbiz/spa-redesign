@@ -24,7 +24,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "Hot stone massage is a full-body massage using heated basalt stones to relax your muscles. Sessions are 1 hour (IDR 250.000), 1.5 hours (IDR 380.000) or 2 hours (IDR 495.000) per person, at our spa or at your villa or hotel. The stones are heated to a comfortable temperature and tested before use.",
+        "text": "Hot stone massage is a full-body massage using heated basalt stones to relax your muscles. Sessions are 1 hour (IDR 269.000), 1.5 hours (IDR 389.000) or 2 hours (IDR 509.000) per person, at our spa or at your villa or hotel. The stones are heated to a comfortable temperature and tested before use.",
         "items": [
           {
             "label": "Treatment",
@@ -32,7 +32,7 @@
           },
           {
             "label": "Length and price",
-            "value": "Per person: 1 hour IDR 250.000 · 1.5 hours IDR 380.000 · 2 hours IDR 495.000"
+            "value": "Per person: 1 hour IDR 269.000 · 1.5 hours IDR 389.000 · 2 hours IDR 509.000"
           },
           {
             "label": "Packages",
@@ -184,7 +184,7 @@
                 "props": {
                   "sessions": [
                     {
-                      "price": "IDR 250.000",
+                      "price": "IDR 269.000",
                       "duration": "1 Hour",
                       "details": [
                         "Full-body hot stone massage",
@@ -193,7 +193,7 @@
                       ]
                     },
                     {
-                      "price": "IDR 380.000",
+                      "price": "IDR 389.000",
                       "duration": "1.5 Hours",
                       "details": [
                         "Full-body hot stone massage",
@@ -202,7 +202,7 @@
                       ]
                     },
                     {
-                      "price": "IDR 495.000",
+                      "price": "IDR 509.000",
                       "duration": "2 Hours",
                       "details": [
                         "Extended hot stone treatment",
@@ -413,11 +413,11 @@
               },
               {
                 "question": "How much does a hot stone massage cost in Seminyak?",
-                "answer": "A hot stone massage at Spa Bali Moon in Seminyak costs IDR 250.000 for 1 hour, IDR 380.000 for 1.5 hours and IDR 495.000 for 2 hours per person. Four packages from IDR 420.000 per person add a body scrub, cream bath, facial or pedicure. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area."
+                "answer": "A hot stone massage at Spa Bali Moon in Seminyak costs IDR 269.000 for 1 hour, IDR 389.000 for 1.5 hours and IDR 509.000 for 2 hours per person. Four packages from IDR 420.000 per person add a body scrub, cream bath, facial or pedicure. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area."
               },
               {
                 "question": "How long does a hot stone massage take?",
-                "answer": "A hot stone massage at Spa Bali Moon in Seminyak takes 1 hour (IDR 250.000), 1.5 hours (IDR 380.000) or 2 hours (IDR 495.000) per person."
+                "answer": "A hot stone massage at Spa Bali Moon in Seminyak takes 1 hour (IDR 269.000), 1.5 hours (IDR 389.000) or 2 hours (IDR 509.000) per person."
               },
               {
                 "question": "Can I book a hot stone massage for today?",

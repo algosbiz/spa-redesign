@@ -25,7 +25,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "A virgin coconut oil massage is a full-body massage using cold-pressed coconut oil to keep your skin soft while your muscles relax. Sessions are 1 hour (IDR 300.000), 1.5 hours (IDR 440.000) or 2 hours (IDR 580.000) per person, at our spa or at your villa or hotel. Tell us before your appointment if you have a coconut allergy.",
+        "text": "A virgin coconut oil massage is a full-body massage using cold-pressed coconut oil to keep your skin soft while your muscles relax. Sessions are 1 hour (IDR 319.000), 1.5 hours (IDR 459.000) or 2 hours (IDR 609.000) per person, at our spa or at your villa or hotel. Tell us before your appointment if you have a coconut allergy.",
         "items": [
           {
             "label": "Treatment",
@@ -33,7 +33,7 @@
           },
           {
             "label": "Length and price",
-            "value": "Per person: 1 hour IDR 300.000 · 1.5 hours IDR 440.000 · 2 hours IDR 580.000"
+            "value": "Per person: 1 hour IDR 319.000 · 1.5 hours IDR 459.000 · 2 hours IDR 609.000"
           },
           {
             "label": "Where",
@@ -135,7 +135,7 @@
             "text": "Choose 1, 1.5 or 2 hours. Every session uses pure cold-pressed coconut oil, and longer sessions give more time for tired muscles.",
             "packages": [
               {
-                "price": "IDR 300.000",
+                "price": "IDR 319.000",
                 "name": "1 Hour",
                 "treatments": [
                   "First-time guests",
@@ -144,7 +144,7 @@
                 ]
               },
               {
-                "price": "IDR 440.000",
+                "price": "IDR 459.000",
                 "name": "1.5 Hours",
                 "treatments": [
                   "Deeper relaxation",
@@ -153,7 +153,7 @@
                 ]
               },
               {
-                "price": "IDR 580.000",
+                "price": "IDR 609.000",
                 "name": "2 Hours",
                 "treatments": [
                   "A complete wellness experience",
@@ -360,11 +360,11 @@
               },
               {
                 "question": "How much does a coconut oil massage cost in Seminyak?",
-                "answer": "A virgin coconut oil massage at Spa Bali Moon in Seminyak costs IDR 300.000 for 1 hour, IDR 440.000 for 1.5 hours and IDR 580.000 for 2 hours per person. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. We accept Visa, Mastercard or cash, and you can book on WhatsApp."
+                "answer": "A virgin coconut oil massage at Spa Bali Moon in Seminyak costs IDR 319.000 for 1 hour, IDR 459.000 for 1.5 hours and IDR 609.000 for 2 hours per person. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area. We accept Visa, Mastercard or cash, and you can book on WhatsApp."
               },
               {
                 "question": "How long does a coconut oil massage take?",
-                "answer": "A virgin coconut oil massage at Spa Bali Moon in Seminyak takes 1 hour (IDR 300.000), 1.5 hours (IDR 440.000) or 2 hours (IDR 580.000) per person."
+                "answer": "A virgin coconut oil massage at Spa Bali Moon in Seminyak takes 1 hour (IDR 319.000), 1.5 hours (IDR 459.000) or 2 hours (IDR 609.000) per person."
               },
               {
                 "question": "Can I ask for a female or male therapist for my coconut oil massage?",

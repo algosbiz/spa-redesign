@@ -31,7 +31,7 @@
         {
           "type": "QuickFacts",
           "props": {
-            "text": "Balinese massage is a full-body massage with steady pressure, gentle stretching and aromatic oils. Sessions are 1 hour (IDR 159.000), 1.5 hours (IDR 239.000) or 2 hours (IDR 330.000) per person, at our spa or at your villa or hotel. It's the treatment we recommend most often for first-time guests.",
+            "text": "Balinese massage is a full-body massage with steady pressure, gentle stretching and aromatic oils. Sessions are 1 hour (IDR 189.000), 1.5 hours (IDR 279.000) or 2 hours (IDR 359.000) per person, at our spa or at your villa or hotel. It's the treatment we recommend most often for first-time guests.",
             "items": [
               {
                 "label": "Treatment",
@@ -39,7 +39,7 @@
               },
               {
                 "label": "Length and price",
-                "value": "Per person: 1 hour IDR 159.000 · 1.5 hours IDR 239.000 · 2 hours IDR 330.000"
+                "value": "Per person: 1 hour IDR 189.000 · 1.5 hours IDR 279.000 · 2 hours IDR 359.000"
               },
               {
                 "label": "Packages",
@@ -216,7 +216,7 @@
                       "sessions": [
                         {
                           "duration": "1 Hour",
-                          "price": "IDR 159.000",
+                          "price": "IDR 189.000",
                           "details": [
                             "Full-body relaxation",
                             "Everyday muscle tension",
@@ -225,7 +225,7 @@
                         },
                         {
                           "duration": "1.5 Hours",
-                          "price": "IDR 239.000",
+                          "price": "IDR 279.000",
                           "details": [
                             "More complete full-body care",
                             "Extra focus on tense areas",
@@ -234,7 +234,7 @@
                         },
                         {
                           "duration": "2 Hours",
-                          "price": "IDR 330.000",
+                          "price": "IDR 359.000",
                           "details": [
                             "Extended full-body treatment",
                             "More time for problem areas",
@@ -489,7 +489,7 @@
                   },
                   {
                     "question": "How much does a Balinese massage cost in Seminyak?",
-                    "answer": "A Balinese massage at Spa Bali Moon in Seminyak costs IDR 159.000 for 1 hour, IDR 239.000 for 1.5 hours and IDR 330.000 for 2 hours per person. Packages with a manicure and pedicure, cream bath or facial start at IDR 375.000 per person. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area."
+                    "answer": "A Balinese massage at Spa Bali Moon in Seminyak costs IDR 189.000 for 1 hour, IDR 279.000 for 1.5 hours and IDR 359.000 for 2 hours per person. Packages with a manicure and pedicure, cream bath or facial start at IDR 375.000 per person. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area."
                   },
                   {
                     "question": "Which massage is best if I've never had one before?",
@@ -497,11 +497,11 @@
                   },
                   {
                     "question": "How long should a Balinese massage be?",
-                    "answer": "One hour covers the whole body and costs IDR 159.000 per person at Spa Bali Moon, which also suits guests with limited time. Choose 1.5 hours (IDR 239.000) or 2 hours (IDR 330.000) if you want more time on tense areas or a slower, more unhurried Balinese massage."
+                    "answer": "One hour covers the whole body and costs IDR 189.000 per person at Spa Bali Moon, which also suits guests with limited time. Choose 1.5 hours (IDR 279.000) or 2 hours (IDR 359.000) if you want more time on tense areas or a slower, more unhurried Balinese massage."
                   },
                   {
                     "question": "How is Balinese massage different from traditional or deep tissue massage?",
-                    "answer": "Balinese massage uses steady pressure, flowing strokes, gentle stretching and aromatic oils. Traditional massage at Spa Bali Moon is firmer, using kneading and focused pressure to release muscle tension, while deep tissue massage is a firm, slow massage that works deeper into tight muscles. For 1 hour they cost IDR 159.000, IDR 169.000 and IDR 269.000 per person."
+                    "answer": "Balinese massage uses steady pressure, flowing strokes, gentle stretching and aromatic oils. Traditional massage at Spa Bali Moon is firmer, using kneading and focused pressure to release muscle tension, while deep tissue massage is a firm, slow massage that works deeper into tight muscles. For 1 hour they cost IDR 189.000, IDR 199.000 and IDR 279.000 per person."
                   },
                   {
                     "question": "Can couples have a Balinese massage side by side?",
