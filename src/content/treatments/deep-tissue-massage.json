@@ -60,6 +60,10 @@
             "label": "Deep tissue massage prices"
           },
           {
+            "href": "#deep-tissue-massage-packages",
+            "label": "Deep tissue massage packages"
+          },
+          {
             "href": "#when-deep-tissue-helps",
             "label": "When it helps"
           },
@@ -177,6 +181,54 @@
           }
         }
       ]
+    },
+    {
+      "type": "div",
+      "props": {
+        "id": "deep-tissue-massage-packages",
+        "className": "page-anchor"
+      }
+    },
+    {
+      "type": "CompareTable",
+      "props": {
+        "leftShapeSrc": "/images/shape/feature-six-shape.png",
+        "title": "Deep Tissue Massage Packages",
+        "text": "A 1-hour deep tissue massage with a lighter treatment to finish, for less than booking them one by one. Prices per person, tax included.",
+        "caption": "Deep tissue massage packages and prices",
+        "columns": [
+          {
+            "name": "What It Adds",
+            "short": "Adds"
+          },
+          {
+            "name": "Booked Separately",
+            "short": "Separately"
+          },
+          {
+            "name": "Package Price",
+            "short": "Package"
+          }
+        ],
+        "rows": [
+          {
+            "label": "With a head massage",
+            "values": [
+              "30 minutes on the head, neck and shoulders",
+              "IDR 369.000",
+              "IDR 350.000"
+            ]
+          },
+          {
+            "label": "With a body scrub",
+            "values": [
+              "An exfoliating scrub in a scent you choose",
+              "IDR 448.000",
+              "IDR 420.000"
+            ]
+          }
+        ]
+      }
     },
     {
       "type": "div",

@@ -31,6 +31,11 @@ const PRICES: Record<string, (twoPax: boolean) => number> = {
   "30|ear candle": (two) => priceOf("ear-candle", "30 Minutes") * (two ? 2 : 1),
   "60|lymphatic": () => priceOf("lymphatic-massage", "1 Hour"),
   "60|bali moon gold facial": () => priceOf("bali-moon-gold-facial", "Price"),
+  // Lymphatic, sports, deep tissue and after-sun packages (owner, 7 Dec 2026).
+  "60|sports": () => priceOf("sport-massage", "1 Hour"),
+  "60|deep tissue": () => priceOf("deep-tissue-massage", "1 Hour"),
+  "60|reflexology": () => priceOf("foot-reflexology", "1 Hour"),
+  "60|sunburn treatment": () => priceOf("aloe-vera-massage", "1 Hour"),
 };
 
 /** "1 Hr", "1,5 Hr", "30 Mins", "45–55 Mins" -> [shortest, longest] in minutes; null when it is not a length. */
