@@ -1646,7 +1646,7 @@ export const pricelistPage = {
     },
     {
       question: "4. Are the prices listed for each treatment?",
-      answer: "Yes. Every treatment and package on the Spa Bali Moon price list has its price listed, in Indonesian rupiah (IDR), with each duration priced separately. For example, Balinese massage is IDR 159.000 for 1 hour, IDR 239.000 for 1.5 hours and IDR 330.000 for 2 hours. Home service adds IDR 75.000 per therapist in the Seminyak area."
+      answer: "Yes. Every treatment and package on the Spa Bali Moon price list has its price listed, in Indonesian rupiah (IDR), with each duration priced separately. For example, Balinese massage is IDR 189.000 for 1 hour, IDR 279.000 for 1.5 hours and IDR 359.000 for 2 hours. Home service adds IDR 75.000 per therapist in the Seminyak area."
     },
     {
       question: "5. Can I book a treatment at my hotel or villa?",
@@ -1666,7 +1666,7 @@ export const pricelistPage = {
     },
     {
       question: "9. What is your cheapest treatment?",
-      answer: "The lowest price on the Spa Bali Moon menu is IDR 69.000 for nail colour on feet or hands. For massage, the lowest-priced options are the 30-minute traditional massage and 30-minute back massage at IDR 90.000. For a full hour, Balinese massage at IDR 159.000 is the most affordable full-body treatment."
+      answer: "The lowest price on the Spa Bali Moon menu is IDR 69.000 for nail colour on feet or hands. For massage, the lowest-priced options are the 30-minute back massage and 30-minute head massage at IDR 90.000. For a full hour, Balinese massage at IDR 189.000 is the most affordable full-body treatment."
     },
     {
       question: "10. Are prices per person or per booking?",
