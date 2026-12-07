@@ -684,19 +684,19 @@
     options: [
       {
         label: "1 Hour · Balinese Massage · 2 Pax",
-        price: 319_000,
+        price: 379_000,
         homeServiceLabel: "1 Hour – Balinese Massage · 2 pax",
         homeLabel: "1 Hour · 2 pax",
       },
       {
         label: "1.5 Hours · Balinese Massage · 2 Pax",
-        price: 479_000,
+        price: 559_000,
         homeServiceLabel: "1.5 Hours – Balinese Massage · 2 pax",
         homeLabel: "1.5 Hours · 2 pax",
       },
       {
         label: "2 Hours · Balinese Massage · 2 Pax",
-        price: 659_000,
+        price: 719_000,
         homeServiceLabel: "2 Hours – Balinese Massage · 2 pax",
         homeLabel: "2 Hours · 2 pax",
       },
@@ -722,19 +722,19 @@
     options: [
       {
         label: "1 Hour · Traditional Massage · 2 Pax",
-        price: 339_000,
+        price: 399_000,
         homeServiceLabel: "1 Hour – Traditional Massage · 2 pax",
         homeLabel: "1 Hour · 2 pax",
       },
       {
         label: "1.5 Hours · Traditional Massage · 2 Pax",
-        price: 519_000,
+        price: 579_000,
         homeServiceLabel: "1.5 Hours – Traditional Massage · 2 pax",
         homeLabel: "1.5 Hours · 2 pax",
       },
       {
         label: "2 Hours · Traditional Massage · 2 Pax",
-        price: 679_000,
+        price: 759_000,
         homeServiceLabel: "2 Hours – Traditional Massage · 2 pax",
         homeLabel: "2 Hours · 2 pax",
       },
@@ -759,20 +759,20 @@
     options: [
       {
         label: "1 Hour · Deep Tissue Massage · 2 Pax",
-        price: 539_000,
+        price: 559_000,
         homeServiceLabel: "1 Hour – Deep Tissue Massage · 2 pax",
         homeLabel: "1 Hour · 2 pax",
       },
       {
         label: "1.5 Hours · Deep Tissue Massage · 2 Pax",
-        price: 719_000,
+        price: 819_000,
         homeServiceLabel: "1.5 Hours – Deep Tissue Massage · 2 pax",
         homeLabel: "1.5 Hours · 2 pax",
       },
       {
         // 9 Nov (owner): 2 hours for two, as the single 2-hour deep tissue (518.000).
         label: "2 Hours · Deep Tissue Massage · 2 Pax",
-        price: 1_039_000,
+        price: 1_059_000,
         homeServiceLabel: "2 Hours – Deep Tissue Massage · 2 pax",
         homeLabel: "2 Hours · 2 pax",
       },
@@ -792,19 +792,19 @@
     options: [
       {
         label: "1 Hour · Warm Candle Massage · 2 Pax",
-        price: 539_000,
+        price: 639_000,
         homeServiceLabel: "1 Hour – Warm Candle Massage · 2 pax",
         homeLabel: "1 Hour · 2 pax",
       },
       {
         label: "1.5 Hours · Warm Candle Massage · 2 Pax",
-        price: 799_000,
+        price: 919_000,
         homeServiceLabel: "1.5 Hours – Warm Candle Massage · 2 pax",
         homeLabel: "1.5 Hours · 2 pax",
       },
       {
         label: "2 Hours · Warm Candle Massage · 2 Pax",
-        price: 999_000,
+        price: 1_219_000,
         homeServiceLabel: "2 Hours – Warm Candle Massage · 2 pax",
         homeLabel: "2 Hours · 2 pax",
       },

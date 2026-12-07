@@ -99,7 +99,7 @@ const FAQ = [
   {
     question: "Can we book a couples massage at our villa or hotel?",
     answer:
-      "Yes. Two therapists arrive together, so you're both treated at the same time. A 60-minute couple Balinese massage is IDR 319.000 for two, plus IDR 75.000 per therapist (IDR 150.000) in the Seminyak area.",
+      "Yes. Two therapists arrive together, so you're both treated at the same time. A 60-minute couple Balinese massage is IDR 379.000 for two, plus IDR 75.000 per therapist (IDR 150.000) in the Seminyak area.",
   },
   {
     question: "Can I ask for a female or male therapist?",
@@ -481,36 +481,36 @@ export default function OutcallPage() {
                         name: "Couple Massage Balinese",
                         desc: "Performed side by side using steady pressure and flowing techniques for shared relaxation.",
                         options: [
-                          { time: "1 Hour – Balinese Massage · 2 pax", price: "319.000" },
-                          { time: "1.5 Hours – Balinese Massage · 2 pax", price: "479.000" },
-                          { time: "2 Hours – Balinese Massage · 2 pax", price: "659.000" },
+                          { time: "1 Hour – Balinese Massage · 2 pax", price: "379.000" },
+                          { time: "1.5 Hours – Balinese Massage · 2 pax", price: "559.000" },
+                          { time: "2 Hours – Balinese Massage · 2 pax", price: "719.000" },
                         ],
                       },
                       {
                         name: "Couple Traditional Massage",
                         desc: "Applied with firmer pressure to help reduce tension while relaxing together.",
                         options: [
-                          { time: "1 Hour – Traditional Massage · 2 pax", price: "339.000" },
-                          { time: "1.5 Hours – Traditional Massage · 2 pax", price: "519.000" },
-                          { time: "2 Hours – Traditional Massage · 2 pax", price: "679.000" },
+                          { time: "1 Hour – Traditional Massage · 2 pax", price: "399.000" },
+                          { time: "1.5 Hours – Traditional Massage · 2 pax", price: "579.000" },
+                          { time: "2 Hours – Traditional Massage · 2 pax", price: "759.000" },
                         ],
                       },
                       {
                         name: "Couple Deep Tissue Massage",
                         desc: "Delivered with deeper pressure for two, aimed at easing tight muscles and improving comfort.",
                         options: [
-                          { time: "1 Hour – Deep Tissue Massage · 2 pax", price: "539.000" },
-                          { time: "1.5 Hours – Deep Tissue Massage · 2 pax", price: "719.000" },
-                          { time: "2 Hours – Deep Tissue Massage · 2 pax", price: "1.039.000" },
+                          { time: "1 Hour – Deep Tissue Massage · 2 pax", price: "559.000" },
+                          { time: "1.5 Hours – Deep Tissue Massage · 2 pax", price: "819.000" },
+                          { time: "2 Hours – Deep Tissue Massage · 2 pax", price: "1.059.000" },
                         ],
                       },
                       {
                         name: "Couple Warm Candle Massage",
                         desc: "Two warm candle massages side by side: lukewarm wax from a natural shea butter candle, dripped onto the skin and massaged in.",
                         options: [
-                          { time: "1 Hour – Warm Candle Massage · 2 pax", price: "539.000" },
-                          { time: "1.5 Hours – Warm Candle Massage · 2 pax", price: "799.000" },
-                          { time: "2 Hours – Warm Candle Massage · 2 pax", price: "999.000" },
+                          { time: "1 Hour – Warm Candle Massage · 2 pax", price: "639.000" },
+                          { time: "1.5 Hours – Warm Candle Massage · 2 pax", price: "919.000" },
+                          { time: "2 Hours – Warm Candle Massage · 2 pax", price: "1.219.000" },
                         ],
                       },
                       {
@@ -862,9 +862,9 @@ export default function OutcallPage() {
                     desc: "Designed for two to relax together while easing the body and sharing a calm moment.",
                     image: "/images/listmenu/couplebalinesemassage.webp",
                     options: [
-                      { time: "1 Hour – Balinese Massage · 2 pax", price: "319.000" },
-                      { time: "1.5 Hours – Balinese Massage · 2 pax", price: "479.000" },
-                      { time: "2 Hours – Balinese Massage · 2 pax", price: "659.000" },
+                      { time: "1 Hour – Balinese Massage · 2 pax", price: "379.000" },
+                      { time: "1.5 Hours – Balinese Massage · 2 pax", price: "559.000" },
+                      { time: "2 Hours – Balinese Massage · 2 pax", price: "719.000" },
                     ],
                   },
                   {
@@ -873,9 +873,9 @@ export default function OutcallPage() {
                     desc: "Delivered with deeper pressure for two, aimed at easing tight muscles and improving comfort.",
                     image: "/images/listmenu/coupledeeptissumassage.webp",
                     options: [
-                      { time: "1 Hour – Deep Tissue Massage · 2 pax", price: "539.000" },
-                      { time: "1.5 Hours – Deep Tissue Massage · 2 pax", price: "719.000" },
-                      { time: "2 Hours – Deep Tissue Massage · 2 pax", price: "1.039.000" },
+                      { time: "1 Hour – Deep Tissue Massage · 2 pax", price: "559.000" },
+                      { time: "1.5 Hours – Deep Tissue Massage · 2 pax", price: "819.000" },
+                      { time: "2 Hours – Deep Tissue Massage · 2 pax", price: "1.059.000" },
                     ],
                   },
                   {
@@ -884,9 +884,9 @@ export default function OutcallPage() {
                     desc: "Applied with firmer pressure to help reduce tension while relaxing together.",
                     image: "/images/listmenu/coupletraditionalmassage.webp",
                     options: [
-                      { time: "1 Hour – Traditional Massage · 2 pax", price: "339.000" },
-                      { time: "1.5 Hours – Traditional Massage · 2 pax", price: "519.000" },
-                      { time: "2 Hours – Traditional Massage · 2 pax", price: "679.000" },
+                      { time: "1 Hour – Traditional Massage · 2 pax", price: "399.000" },
+                      { time: "1.5 Hours – Traditional Massage · 2 pax", price: "579.000" },
+                      { time: "2 Hours – Traditional Massage · 2 pax", price: "759.000" },
                     ],
                   },
                   {
@@ -895,9 +895,9 @@ export default function OutcallPage() {
                     desc: "Two warm candle massages side by side: lukewarm wax from a natural shea butter candle, dripped onto the skin and massaged in.",
                     image: "/images/listmenu/couplewarmcandle-2.webp",
                     options: [
-                      { time: "1 Hour – Warm Candle Massage · 2 pax", price: "539.000" },
-                      { time: "1.5 Hours – Warm Candle Massage · 2 pax", price: "799.000" },
-                      { time: "2 Hours – Warm Candle Massage · 2 pax", price: "999.000" },
+                      { time: "1 Hour – Warm Candle Massage · 2 pax", price: "639.000" },
+                      { time: "1.5 Hours – Warm Candle Massage · 2 pax", price: "919.000" },
+                      { time: "2 Hours – Warm Candle Massage · 2 pax", price: "1.219.000" },
                     ],
                   },
                 ],

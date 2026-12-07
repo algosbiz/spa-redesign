@@ -85,7 +85,7 @@ export function spaSchema() {
       closes: business.openingHours.closes,
     },
     // Lowest and highest prices on the spa menu (the highest is for two guests).
-    priceRange: "IDR 69.000 – IDR 999.000",
+    priceRange: "IDR 69.000 – IDR 1.219.000",
     currenciesAccepted: "IDR",
     paymentAccepted: business.acceptedPayments.join(", "),
     areaServed: [...homeServiceAreas.near, ...homeServiceAreas.further].map((name) => ({
