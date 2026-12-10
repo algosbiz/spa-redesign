@@ -393,9 +393,11 @@ export const catalog: CatalogItem[] = [
     image: "/images/listmenu/hairbraiding.webp",
     desc: "Braids for the beach, events or everyday wear, priced by hair length.",
     options: [
-      { label: "Short Hair", price: "IDR 499.000" },
-      { label: "Medium Hair", price: "IDR 659.000" },
-      { label: "Long Hair", price: "IDR 899.000" },
+      { label: "Short Hair", price: "IDR 299.000" },
+      { label: "Medium Hair", price: "IDR 399.000" },
+      { label: "Long Hair", price: "IDR 499.000" },
+      { label: "Medium Hair with Extensions", price: "IDR 599.000" },
+      { label: "Long Hair with Extensions", price: "IDR 799.000" },
     ],
   },
   {

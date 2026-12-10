@@ -2,7 +2,8 @@
 // Please do not rewrite texts or prices without checking migration/migration-audit.md first.
 //
 // Page: https://spabalimoon.com/seminyak/hair-braiding/
-// Prices since 1 Nov 2026 (owner): short 499.000, medium 659.000, long 899.000, also
+// Prices since 10 Dec 2026 (owner): short 299.000, medium 399.000, long 499.000; with extensions
+// medium 599.000, long 799.000 (1 Nov to 10 Dec: 499/659/899), also
 // on the price list (src/data/pricelist.ts) and every menu. The page body is
 // src/content/treatments/hair-braiding.json.
 
@@ -15,7 +16,7 @@ const hairBraiding: Treatment = {
   cardImage: { src: "/images/beauty/hair-braiding/hairbraiding-3.webp", alt: "Hair Braiding", width: 630, height: 580 },
   seo: {
     title: "Hair Braiding & Bali Braids in Seminyak | Spa Bali Moon",
-    description: "Braids for the beach, a wedding or the rest of your trip, with extensions on some styles. From IDR 499.000 in Seminyak, at our spa or your villa.",
+    description: "Braids for the beach, a wedding or the rest of your trip, with extensions on some styles. From IDR 299.000 in Seminyak, at our spa or your villa.",
   },
   hero: {
     eyebrow: "Creative Hairstyles",
@@ -59,24 +60,25 @@ const hairBraiding: Treatment = {
           cards: [
             {
               label: "Short Hair",
-              price: 499_000,
+              price: 299_000,
               points: ["Bob or shoulder-length hair", "Simple braid styles", "Quick styling sessions"],
               bookButton: true,
             },
             {
               label: "Medium Hair",
-              price: 659_000,
+              price: 399_000,
               points: [
                 "Most Dutch braid styles",
                 "Added braid definition",
                 "Everyday or holiday hairstyles",
+                "With extensions: IDR 599.000",
               ],
               bookButton: true,
             },
             {
               label: "Long Hair",
-              price: 899_000,
-              points: ["Longer braid designs", "Fuller braided looks", "Hair extensions if preferred"],
+              price: 499_000,
+              points: ["Longer braid designs", "Fuller braided looks", "With extensions: IDR 799.000"],
               bookButton: true,
             },
           ],

@@ -2,7 +2,7 @@
 // pump, no flame; at the spa and as home service. Prices since 1 Nov (owner):
 // 1 hour dry cupping IDR 499.000, 1 hour wet cupping IDR 649.000 (tiny pricks
 // with a sterile, single-use lancet, then the same pump cups), and 1 hour
-// Balinese + 1 hour dry cupping IDR 599.000 (658.000 separately). 9 Nov (owner):
+// Balinese + 1 hour dry cupping IDR 599.000 (688.000 separately since Dec 2026). 9 Nov (owner):
 // the cupping is 30 minutes, not 1 hour; prices unchanged. The page body is
 // src/content/treatments/cupping-therapy.json; the photos in
 // /images/services/cuppingtherapy/ are placeholders from other massage pages.

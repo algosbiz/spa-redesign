@@ -792,9 +792,11 @@ export default function OutcallPage() {
                     desc: "Braids for the beach, events or everyday wear, priced by hair length, at your villa or hotel.",
                     image: "/images/beauty/hair-braiding/hairbraiding-3.webp",
                     options: [
-                      { time: "Short Hair", price: "499.000" },
-                      { time: "Medium Hair", price: "659.000" },
-                      { time: "Long Hair", price: "899.000" },
+                      { time: "Short Hair", price: "299.000" },
+                      { time: "Medium Hair", price: "399.000" },
+                      { time: "Long Hair", price: "499.000" },
+                      { time: "Medium Hair with Extensions", price: "599.000" },
+                      { time: "Long Hair with Extensions", price: "799.000" },
                     ],
                   },
                   {
