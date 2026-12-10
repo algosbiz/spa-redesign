@@ -661,15 +661,23 @@ export const pricelistPage = {
           options: [
             {
               time: "Short Hair",
-              price: "IDR 499.000"
+              price: "IDR 299.000"
             },
             {
               time: "Medium Hair",
-              price: "IDR 659.000"
+              price: "IDR 399.000"
             },
             {
               time: "Long Hair",
-              price: "IDR 899.000"
+              price: "IDR 499.000"
+            },
+            {
+              time: "Medium Hair with Extensions",
+              price: "IDR 599.000"
+            },
+            {
+              time: "Long Hair with Extensions",
+              price: "IDR 799.000"
             }
           ],
           id: 31,

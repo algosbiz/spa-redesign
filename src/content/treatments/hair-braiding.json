@@ -24,7 +24,7 @@
     {
       "type": "QuickFacts",
       "props": {
-        "text": "Hair braiding takes 30 minutes to 2 hours, depending on the style and your hair length, at our spa or at your villa or hotel. Extensions are available on selected styles. Prices follow hair length: IDR 499.000 for short, IDR 659.000 for medium and IDR 899.000 for long hair.",
+        "text": "Hair braiding takes 30 minutes to 2 hours, depending on the style and your hair length, at our spa or at your villa or hotel. Extensions are available on selected styles. Prices follow hair length: IDR 299.000 for short, IDR 399.000 for medium and IDR 499.000 for long hair, or IDR 599.000 for medium and IDR 799.000 for long hair with extensions.",
         "items": [
           {
             "label": "Treatment",
@@ -36,7 +36,7 @@
           },
           {
             "label": "Price by hair length",
-            "value": "Short IDR 499.000 · Medium IDR 659.000 · Long IDR 899.000"
+            "value": "Short IDR 299.000 · Medium IDR 399.000 · Long IDR 499.000 · With extensions from IDR 599.000"
           },
           {
             "label": "Time",
@@ -142,7 +142,7 @@
             "text": "Pricing is based on hair length, allowing enough time to create neat, balanced braids while adapting the technique to your preferred style and overall hair volume.",
             "packages": [
               {
-                "price": "IDR 499.000",
+                "price": "IDR 299.000",
                 "name": "Short Hair",
                 "treatments": [
                   "Bob or shoulder-length hair",
@@ -151,21 +151,22 @@
                 ]
               },
               {
-                "price": "IDR 659.000",
+                "price": "IDR 399.000",
                 "name": "Medium Hair",
                 "treatments": [
                   "Most Dutch braid styles",
                   "Added braid definition",
-                  "Everyday or holiday hairstyles"
+                  "Everyday or holiday hairstyles",
+                  "With extensions: IDR 599.000"
                 ]
               },
               {
-                "price": "IDR 899.000",
+                "price": "IDR 499.000",
                 "name": "Long Hair",
                 "treatments": [
                   "Longer braid designs",
                   "Fuller braided looks",
-                  "Hair extensions if preferred"
+                  "With extensions: IDR 799.000"
                 ]
               }
             ]
@@ -365,7 +366,7 @@
               },
               {
                 "question": "How much does hair braiding cost in Seminyak?",
-                "answer": "IDR 499.000 for short hair, IDR 659.000 for medium hair and IDR 899.000 for long hair at Spa Bali Moon in Seminyak. Short covers bob or shoulder-length hair. Extensions are available on selected styles; message us on WhatsApp for the price. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area."
+                "answer": "IDR 299.000 for short hair, IDR 399.000 for medium hair and IDR 499.000 for long hair at Spa Bali Moon in Seminyak. Short covers bob or shoulder-length hair. With extensions, medium hair is IDR 599.000 and long hair IDR 799.000. Home service at your villa or hotel adds IDR 75.000 per therapist in the Seminyak area."
               },
               {
                 "question": "Where can I get my hair braided in Seminyak?",

@@ -111,7 +111,7 @@
     // Added 24 Oct (owner): cupping, 1 hour. 1 Nov (owner): dry 500.000 →
     // 499.000, wet cupping added at 649.000, and the combo, which read as
     // "2 hours with massage", now names both hours: 1 hour Balinese + 1 hour
-    // dry cupping, 600.000 → 599.000 (499.000 + 159.000 = 658.000 separately).
+    // dry cupping, 600.000 → 599.000 (499.000 + 189.000 = 688.000 separately since Dec 2026).
     // 9 Nov (owner): the cupping itself is 30 minutes, not 1 hour; prices
     // unchanged (30 Min Dry 499.000, 30 Min Wet 649.000, 1 Hour Balinese +
     // 30 Min Dry 599.000).
@@ -580,9 +580,12 @@
     pageSlug: "hair-braiding",
     image: { src: "/images/beauty/hair-braiding/hairbraiding-3.webp", alt: "Hair Braiding", width: 630, height: 580 },
     options: [
-      { label: "Short Hair", price: 499_000 },
-      { label: "Medium Hair", price: 659_000 },
-      { label: "Long Hair", price: 899_000 },
+      // 10 Dec 2026 (owner): lower prices, and extensions priced (were "message us").
+      { label: "Short Hair", price: 299_000 },
+      { label: "Medium Hair", price: 399_000 },
+      { label: "Long Hair", price: 499_000 },
+      { label: "Medium Hair with Extensions", price: 599_000 },
+      { label: "Long Hair with Extensions", price: 799_000 },
     ],
     pricelistName: "Hair Braiding",
     pricelistDescription: "Braids for the beach, events or everyday wear, priced by hair length, with extensions on selected styles.",
