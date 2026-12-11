@@ -33,6 +33,7 @@ const Quote = () => (
  */
 export default function TreatmentTestimonials({
   paperDecoration = true,
+  leftShapeSrc = "/images/shape/testimonial-two-shape-left.webp",
   rightShapeSrc = "/images/shape/testimonial-two-shape-right.webp",
   title = "Reviews of Spa Bali Moon",
   reviews = treatmentPageReviews,
@@ -40,6 +41,8 @@ export default function TreatmentTestimonials({
   title?: string;
   reviews?: Testimonial[];
   paperDecoration?: boolean;
+  /** The left-hand decoration; `null` hides it. */
+  leftShapeSrc?: string | null;
   /** `null` hides the right-hand leaf. */
   rightShapeSrc?: string | null;
 }) {
@@ -61,16 +64,11 @@ export default function TreatmentTestimonials({
     <section
       className={`testimonial-section-two${paperDecoration ? " section__decoration-top section__decoration-bottom bg-sub" : ""} pt-170 pb-170`}
     >
-      <div className="shape1">
-        <img
-          loading="lazy"
-          decoding="async"
-          className="animation__arryUpDown"
-          src="/images/shape/testimonial-two-shape-left.webp"
-          alt=""
-          aria-hidden="true"
-        />
-      </div>
+      {leftShapeSrc && (
+        <div className="shape1">
+          <img loading="lazy" decoding="async" className="animation__arryUpDown" src={leftShapeSrc} alt="" aria-hidden="true" />
+        </div>
+      )}
       {rightShapeSrc && (
         <div className="shape2">
           <img

@@ -603,6 +603,8 @@
 [src$="/leaf/11a.webp"] { --r: 1.025; }
 [src$="/leaf/12a.webp"] { --r: 1.026; }
 [src$="/leaf/13a.webp"] { --r: 0.986; }
+[src$="/leaf/15a.webp"] { --r: 1.216; }
+[src$="/leaf/17a.webp"] { --r: 1.199; }
 [src$="/leaf/1a-v2.webp"] { --r: 1.034; }
 [src$="/leaf/2a.webp"] { --r: 0.951; }
 [src$="/leaf/3a.webp"] { --r: 0.976; }
@@ -613,6 +615,9 @@
 [src$="/leaf/8a.webp"] { --r: 0.951; }
 [src$="/leaf/9a.webp"] { --r: 1.054; }
 [src$="/about-left-shape.webp"] { --r: 0.955; }
+[src$="/aloe-vera.webp"] { --r: 1.089; }
+[src$="/ear-candle.webp"] { --r: 1.086; }
+[src$="/hot-stone.webp"] { --r: 1.247; }
 [src$="/about-right-shape.webp"] { --r: 0.806; }
 [src$="/about-two-left.webp"] { --r: 1.379; }
 [src$="/banner-five-shape1.webp"] { --r: 1.017; }
@@ -622,6 +627,7 @@
 [src$="/banner-three-shape2.png"] { --r: 1.042; }
 [src$="/banner-two-shape.webp"] { --r: 1.972; }
 [src$="/feature-six-shape.webp"] { --r: 1.311; }
+[src$="/ghost-leaves.webp"] { --r: 0.976; }
 [src$="/footer-shape-left.png"] { --r: 0.844; }
 [src$="/mirror-left-shape.webp"] { --r: 0.955; }
 [src$="/package-four-shape-left.webp"] { --r: 0.821; }
@@ -716,7 +722,8 @@
    - The decorations that bobbed sideways (arryLeftRight) left a gap at the screen edge
      at the inner end of their 20px; they bob up and down, like the left ones.
    - The FAQ's bowl on the left lies over the photo that stands there from 1400px. */
-section > :is(.shape1, .shape2)[data-deco-hidden] {
+section > :is(.shape1, .shape2)[data-deco-hidden],
+.balinese-massage-faq-shape[data-deco-hidden] {
   display: none !important;
 }
 :is(.shape1, .shape2) > img.animation__arryLeftRight,
@@ -724,7 +731,7 @@ section > :is(.shape1, .shape2)[data-deco-hidden] {
   animation-name: arryUpDown;
 }
 @media (min-width: 1400px) {
-  .faq-section > .shape1 {
+  .page-wrapper:not([data-deco-curated]) .faq-section > .shape1 {
     display: none !important;
   }
 }
@@ -752,4 +759,123 @@ section > :is(.shape1, .shape2)[data-deco-hidden] {
   top: 40px;
   right: 0;
   z-index: -1;
+}
+
+/* The width and height DecorationEdgeClamp gives a decoration's picture give
+   it its proportions before it loads, not a fixed height. */
+:where(section > .shape1, section > .shape2, .balinese-massage-faq-shape) img:where([data-deco-sized]) {
+  height: auto;
+}
+
+/* A DECORATION A PAGE LEAVES OUT (client, 8 Dec, lymphatic page): its src ends
+   in "#off", or it sits in an element with data-deco-off. It stays in the page,
+   unseen and not downloaded, so the twin rule still leaves out the same ones
+   as before (DecorationEdgeClamp, leftOutBefore). */
+section > :is(.shape1, .shape2):has(img[src$="#off"], [data-deco-off]) {
+  display: none !important;
+}
+
+/* A floral ornament after the first on a page shows one leaf that comes in
+   from the screen edge, at the usual size, from the ornament's top corner
+   (DecorationEdgeClamp, data-deco-leaf; client, 8 Dec: the picture centred in
+   the ornament's box floated apart from the edge). */
+:root .page-wrapper section > :is(.shape1, .shape2) .floral-decoration__flowers img.floral-decoration__blossoms[data-deco-leaf] {
+  top: 0 !important;
+  right: 0 !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: calc(var(--deco-size, 135px) * var(--r, 1)) !important;
+  max-width: none !important;
+  height: auto !important;
+  object-fit: fill !important;
+  animation: arryUpDown 2s ease infinite alternate !important;
+}
+
+/* A CURATED PAGE (data-deco-curated on its wrapper, set in its content; client,
+   8 Dec: fewer, calmer decorations, lymphatic page first): one decoration in
+   every other section, chosen for the section's subject, none in a long white
+   stretch. Its content leaves the others out ("#off"); the "Visit us" card,
+   which the template adds, keeps none either. */
+.page-wrapper[data-deco-curated] .visit-us > :is(.shape1, .shape2) {
+  display: none !important;
+}
+/* Only the paper (cream) sections of a curated page carry a decoration, and the
+   closing banner from 1700px: a white section keeps none (client, 8 Dec, on the
+   treatment pages; 11 Dec: every other page the same way). A paper section has
+   the paper background (bg-sub) or the torn paper edges. */
+.page-wrapper[data-deco-curated] section:not(.bg-sub, .section__decoration-top, .section__decoration-bottom, .reserve-cta-section) > :is(.shape1, .shape2) {
+  display: none !important;
+}
+/* The Balinese page's own bowls beside its FAQ and closing banner, outside the
+   sections' slots: its sections' candidates stand in for them. */
+.page-wrapper[data-deco-curated] :is(.balinese-massage-faq-shape, .balinese-massage-cta-shape) {
+  display: none !important;
+}
+/* … so its FAQ's right-hand leaf, which made way for that bowl, shows again
+   (the FAQ was bare from 1440px, where its photo leaves the left one no room;
+   client, 11 Dec). */
+.page-wrapper[data-deco-curated] .balinese-massage-faq .faq-section > .shape2 {
+  display: block;
+}
+/* A leaf or the fern (cut flat on their left) that a curated page puts in the right-hand
+   corner of these sections is turned over, its cut edge against the screen
+   edge (the split sections and the FAQ turn their right-hand leaves
+   themselves: turned twice, the FAQ's cut edge faced the questions, client
+   9 Dec). */
+.page-wrapper[data-deco-curated] :is(.quick-facts, .pricing-section-three, .reserve-cta-section, .compare-section, .service-section-two, .testimonial-section-two) > .shape2 img:is([src*="/leaf/"], [src$="/about-two-left.webp"]) {
+  scale: -1 1;
+}
+/* The closing banner's right-hand slot is turned as a whole on the other pages
+   (above): turned twice, its leaf faced the card. Not turned on a curated page,
+   as on the treatment pages. */
+.page-wrapper[data-deco-curated] .reserve-cta-section > .shape2 {
+  transform: none !important;
+}
+
+/* A split section's right-hand leaf is turned over by its wrapper
+   (.treatment-leaf-shape--right), so its cut edge lies against the screen edge;
+   on laptops the treatment pages undo that turn for the flowers that stood
+   there before (above), which left a curated page's leaf facing the text. Kept
+   turned on a curated page, and the fern, which has no such wrapper, turned too. */
+:root .page-wrapper[data-deco-curated] .about-section:has(> .container > .row > .image-column:first-child) > .shape2 > .treatment-leaf-shape--right {
+  transform: scaleX(-1) !important;
+}
+.page-wrapper[data-deco-curated] :is(.about-section, .about-section-two) > .shape2 > img[src$="/about-two-left.webp"] {
+  scale: -1 1;
+}
+
+/* The closing banner's card fills the width up to 1699px: on a curated page
+   its decoration shows from 1700px, where it fits beside the card (35px clear),
+   and not on laptops, where it would lie on the card's corner (client, 8 Dec). */
+@media (max-width: 1699px) {
+  .page-wrapper[data-deco-curated] .reserve-cta-section > :is(.shape1, .shape2) {
+    display: none !important;
+  }
+}
+
+/* A curated page's decoration that would lie on a photo, a card or text at this
+   width (DecorationEdgeClamp, curate). */
+.page-wrapper[data-deco-curated] section > :is(.shape1, .shape2)[data-deco-thin] {
+  display: none !important;
+}
+
+/* A curated page's prices: a leaf in the right-hand slot stands in the top
+   corner, beside the introduction and above the first package, at the usual
+   size (on laptops, where the tray at the left is left out, the bottom corner
+   is taken by the last package; client, 8 Dec). */
+:root .treatment-page.treatment-page[data-deco-curated] section.pricing-section-three > .shape2.shape2:has(img[src*="/leaf/"]) {
+  top: var(--deco-edge) !important;
+  bottom: auto !important;
+}
+:root .treatment-page.treatment-page[data-deco-curated] section.pricing-section-three > .shape2.shape2 > img[src*="/leaf/"] {
+  width: calc(var(--deco-size) * var(--r, 1.2)) !important;
+}
+
+/* A curated page's FAQ: from 1700px its leaf beside the heading is the usual size
+   (95px for the long headings of other pages; the leaf is left out where it would
+   touch the heading or a question, DecorationEdgeClamp, curate). */
+@media (min-width: 1700px) {
+  :root .treatment-page.treatment-page[data-deco-curated] section.faq-section > .shape2.shape2 > img {
+    width: calc(var(--deco-size) * var(--r, 1.2)) !important;
+  }
 }

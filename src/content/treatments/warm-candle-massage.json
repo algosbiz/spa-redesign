@@ -1,7 +1,9 @@
 {
   "type": "div",
   "props": {
-    "className": "page-wrapper lh p-warm-candle-massage"
+    "className": "page-wrapper lh p-warm-candle-massage",
+    "data-deco-curated": "",
+    "data-deco-start": "R"
   },
   "children": [
     {
@@ -43,7 +45,9 @@
             "label": "Booking",
             "value": "WhatsApp, 9am–11pm"
           }
-        ]
+        ],
+        "leftShapeSrc": "/images/shape/testimonial-two-shape-left.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp"
       }
     },
     {
@@ -88,8 +92,8 @@
     {
       "type": "AboutIntro",
       "props": {
-        "leftShapeSrc": "/images/shape/about-two-left.webp",
-        "rightShapeSrc": "/images/shape/about-two-right.png",
+        "leftShapeSrc": "/images/shape/about-two-left.webp#off",
+        "rightShapeSrc": "/images/shape/about-two-right.png#off",
         "primaryImage": "/images/services/warmcandlemassage/warmcandlemassage-2.webp",
         "primaryAlt": "Warm candle oil being poured onto a guest's back",
         "secondaryImage": "/images/services/warmcandlemassage/warmcandlemassage-12.webp",
@@ -119,7 +123,7 @@
         {
           "type": "TreatmentPricing",
           "props": {
-            "leftShapeSrc": "/images/shape/package-four-shape-left.webp",
+            "leftShapeSrc": "/images/shape/step-shape-left.webp",
             "images": [
               "/images/services/warmcandlemassage/warmcandlemassage-4.webp",
               "/images/services/warmcandlemassage/warmcandlemassage-5.webp",
@@ -161,7 +165,8 @@
                   "A special occasion"
                 ]
               }
-            ]
+            ],
+            "rightShapeSrc": "/images/shape/leaf/12a.webp"
           }
         }
       ]
@@ -199,7 +204,10 @@
     },
     {
       "type": "TreatmentTestimonials",
-      "props": {}
+      "props": {
+        "leftShapeSrc": "/images/shape/about-two-left.webp",
+        "rightShapeSrc": "/images/shape/leaf/2a.webp"
+      }
     },
     {
       "type": "div",
@@ -211,7 +219,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/about-right-shape.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp#off",
         "image": "/images/services/warmcandlemassage/warmcandlemassage-7.webp",
         "imageAlt": "Hands sweeping over a guest's oiled back by candlelight",
         "subTitle": "",
@@ -231,7 +239,9 @@
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
         "badgeTopText": "Made with",
-        "badgeBottomText": "Natural shea butter"
+        "badgeBottomText": "Natural shea butter",
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -244,16 +254,9 @@
     {
       "type": "AboutSplitAlt",
       "props": {
-        "leftShapeSrc": "/images/shape/step-shape-left.webp",
-        "rightShapeSrc": "/images/shape/banner-six-shape2.webp",
-        "rightDecoration": {
-          "$jsx": {
-            "type": "FloralDecoration",
-            "props": {
-              "clustered": true
-            }
-          }
-        },
+        "leftShapeSrc": "/images/shape/leaf/8a.webp",
+        "rightShapeSrc": "/images/shape/leaf/10a.webp",
+        "rightDecoration": null,
         "image": "/images/services/warmcandlemassage/warmcandlemassage-13.webp",
         "imageAlt": "Therapist massaging a guest's shoulders with candle oil",
         "subTitle": "",
@@ -285,7 +288,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/banner-three-shape2.png",
+        "rightShapeSrc": "/images/shape/banner-three-shape2.png#off",
         "image": "/images/services/warmcandlemassage/warmcandlemassage-15.webp",
         "imageAlt": "Therapist giving a warm candle massage on a guest's upper back",
         "subTitle": "",
@@ -304,7 +307,9 @@
         "buttonText": "Book Now",
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
-        "showBadge": false
+        "showBadge": false,
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -375,7 +380,9 @@
                 "question": "Can I ask for a female or male therapist for my warm candle massage?",
                 "answer": "Yes. Tell us your preference when you book your warm candle massage on WhatsApp and we'll arrange a female or male therapist, at our Seminyak spa or at your villa or hotel."
               }
-            ]
+            ],
+            "leftShapeSrc": "/images/shape/leaf/9a.webp",
+            "rightShapeSrc": "/images/shape/leaf/3a.webp"
           }
         }
       ]
@@ -389,8 +396,8 @@
         {
           "type": "ServiceSlider",
           "props": {
-            "leftShapeSrc": "/images/shape/service-shape-left.webp",
-            "rightShapeSrc": "/images/shape/service-shape-right.webp",
+            "leftShapeSrc": "/images/shape/service-shape-left.webp#off",
+            "rightShapeSrc": "/images/shape/service-shape-right.webp#off",
             "subTitle": "Good Together",
             "title": "Treatments to Pair with a Warm Candle Massage",
             "text": "Book one of these with a warm candle massage and enjoy both in one visit.",
@@ -418,7 +425,9 @@
             "backgroundImage": "/images/services/warmcandlemassage/warmcandlemassage-11.webp",
             "title": "Warm Candle Massage at Our Spa or Your Villa",
             "text": "A full-body massage with lukewarm wax from a natural shea butter candle, at our spa in Seminyak or through home service at your villa or hotel.",
-            "closingText": "Tell us about any allergies when you book."
+            "closingText": "Tell us about any allergies when you book.",
+            "leftShapeSrc": "/images/shape/leaf/11a.webp",
+            "rightShapeSrc": "/images/shape/leaf/11a.webp"
           }
         }
       ]

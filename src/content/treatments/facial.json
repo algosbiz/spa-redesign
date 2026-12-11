@@ -1,7 +1,8 @@
 {
   "type": "div",
   "props": {
-    "className": "page-wrapper lh p-facial"
+    "className": "page-wrapper lh p-facial",
+    "data-deco-curated": ""
   },
   "children": [
     {
@@ -51,7 +52,9 @@
             "label": "Booking",
             "value": "WhatsApp, 9am–11pm"
           }
-        ]
+        ],
+        "leftShapeSrc": "/images/shape/step-shape-left.webp",
+        "rightShapeSrc": "/images/shape/leaf/2a.webp"
       }
     },
     {
@@ -100,8 +103,8 @@
     {
       "type": "AboutIntro",
       "props": {
-        "leftShapeSrc": "/images/shape/about-two-left.webp",
-        "rightShapeSrc": "/images/shape/about-two-right.png",
+        "leftShapeSrc": "/images/shape/about-two-left.webp#off",
+        "rightShapeSrc": "/images/shape/about-two-right.png#off",
         "primaryImage": "/images/services/balimoonfacial/balimoonfacial-2.webp",
         "primaryAlt": "Therapist brushing a gold mask onto a guest's face",
         "secondaryImage": "/images/services/balimoonfacial/balimoonfacial-3.webp",
@@ -218,7 +221,8 @@
                   "icon": "/images/spa/Balinese.svg"
                 }
               }
-            }
+            },
+            "rightShapeSrc": "/images/shape/leaf/6a.webp"
           }
         }
       ]
@@ -239,7 +243,7 @@
     {
       "type": "CompareTable",
       "props": {
-        "leftShapeSrc": "/images/shape/feature-six-shape.png",
+        "leftShapeSrc": "/images/shape/feature-six-shape.png#off",
         "title": "All Facials in Seminyak and Their Prices",
         "text": "Spa Bali Moon has six facials, from IDR 169.000 to IDR 269.000 per person, tax included, at our Seminyak spa or at your villa or hotel.",
         "caption": "Facials at Spa Bali Moon in Seminyak, with prices per person",
@@ -296,7 +300,8 @@
               "IDR 169.000"
             ]
           }
-        ]
+        ],
+        "rightShapeSrc": "/images/shape/feature-six-shape.webp#off"
       }
     },
     {
@@ -332,7 +337,10 @@
     },
     {
       "type": "TreatmentTestimonials",
-      "props": {}
+      "props": {
+        "leftShapeSrc": "/images/shape/leaf/9a.webp",
+        "rightShapeSrc": "/images/shape/leaf/1a-v2.webp"
+      }
     },
     {
       "type": "div",
@@ -344,7 +352,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/about-right-shape.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp#off",
         "image": "/images/services/balimoonfacial/balimoonfacial-8.webp",
         "imageAlt": "Therapist applying a gold mask during a facial",
         "subTitle": "",
@@ -364,7 +372,9 @@
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
         "badgeTopText": "Choose your mask",
-        "badgeBottomText": "Tea tree or gold"
+        "badgeBottomText": "Tea tree or gold",
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -377,16 +387,9 @@
     {
       "type": "AboutSplitAlt",
       "props": {
-        "leftShapeSrc": "/images/shape/step-shape-left.webp",
-        "rightShapeSrc": "/images/shape/banner-six-shape2.webp",
-        "rightDecoration": {
-          "$jsx": {
-            "type": "FloralDecoration",
-            "props": {
-              "clustered": true
-            }
-          }
-        },
+        "leftShapeSrc": "/images/shape/leaf/11a.webp",
+        "rightShapeSrc": "/images/shape/leaf/3a.webp",
+        "rightDecoration": null,
         "image": "/images/services/balimoonfacial/balimoonfacial-9.webp",
         "imageAlt": "Therapist cleansing a guest's face with cotton pads",
         "subTitle": "",
@@ -418,7 +421,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/banner-three-shape2.png",
+        "rightShapeSrc": "/images/shape/banner-three-shape2.png#off",
         "image": "/images/services/balimoonfacial/balimoonfacial-10.webp",
         "imageAlt": "Gold facial mask lifted from a wooden bowl with a brush",
         "subTitle": "",
@@ -437,7 +440,9 @@
         "buttonText": "Book Now",
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
-        "showBadge": false
+        "showBadge": false,
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -512,7 +517,9 @@
                 "question": "Can I ask for a female or male therapist for my facial?",
                 "answer": "Yes. Tell us your preference when you book your facial on WhatsApp and we'll arrange a female or male therapist, at our Seminyak spa or at your villa or hotel."
               }
-            ]
+            ],
+            "leftShapeSrc": "/images/shape/leaf/15a.webp",
+            "rightShapeSrc": "/images/shape/leaf/5a.webp"
           }
         }
       ]
@@ -526,8 +533,8 @@
         {
           "type": "ServiceSlider",
           "props": {
-            "leftShapeSrc": "/images/shape/service-shape-left.webp",
-            "rightShapeSrc": "/images/shape/service-shape-right.webp",
+            "leftShapeSrc": "/images/shape/service-shape-left.webp#off",
+            "rightShapeSrc": "/images/shape/service-shape-right.webp#off",
             "subTitle": "Good Together",
             "title": "Treatments to Pair with a Facial",
             "text": "Book one of these with a facial and enjoy both in one visit.",
@@ -555,7 +562,9 @@
             "backgroundImage": "/images/services/balimoonfacial/balimoonfacial-12.webp",
             "title": "The Bali Moon Facial at Our Spa or Your Villa",
             "text": "A 1-hour facial at our Seminyak spa, or at your villa or hotel for an extra IDR 75.000 per therapist in the Seminyak area.",
-            "closingText": "Reserve your facial on WhatsApp, 9am to 11pm."
+            "closingText": "Reserve your facial on WhatsApp, 9am to 11pm.",
+            "leftShapeSrc": "/images/shape/about-two-left.webp",
+            "rightShapeSrc": "/images/shape/about-two-left.webp"
           }
         }
       ]

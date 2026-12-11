@@ -12,6 +12,8 @@ export type TreatmentPricingProps = {
   /** `was`: the price before a package discount, struck through above the price. */
   packages?: { price: string; was?: string; suffix?: string; name: string; treatments: string[]; image?: string }[];
   leftShapeSrc?: string;
+  /** The right-hand decoration (the spa tray); `null` hides it. */
+  rightShapeSrc?: string | null;
   images?: string[];
   /** What each of `images` shows, in the same order (alt text). Without one, the photo is skipped by screen readers. */
   imageAlts?: string[];
@@ -73,6 +75,7 @@ export default function TreatmentPricing({
   text = "Proin efficitur, mauris vel condimentum pulvinar, velit orci consectetur ligula, eget egestas magna mi ut arcu. Phasellus nec odio orci. Nunc id massa ante. Suspendisse sit amet neque euismod, convallis quam eget,",
   packages = DEFAULT_PACKAGES,
   leftShapeSrc = "/images/shape/leaf/4a.webp",
+  rightShapeSrc = "/images/shape/pricing-three-shape-right.webp",
   images = [],
   imageAlts = [],
   topContent,
@@ -89,15 +92,11 @@ export default function TreatmentPricing({
             <img loading="lazy" decoding="async" className="animation__arryUpDown" src={leftShapeSrc} alt="" />
           )}
         </div>
-        <div className="shape2">
-          <img
-            loading="lazy"
-            decoding="async"
-            className="animation__arryLeftRight"
-            src="/images/shape/pricing-three-shape-right.webp"
-            alt=""
-          />
-        </div>
+        {rightShapeSrc && (
+          <div className="shape2">
+            <img loading="lazy" decoding="async" className="animation__arryLeftRight" src={rightShapeSrc} alt="" />
+          </div>
+        )}
         <div className="container">
           {topContent}
           <div className="section-header__flex mb-60">
