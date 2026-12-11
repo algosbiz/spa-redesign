@@ -1,7 +1,8 @@
 {
   "type": "div",
   "props": {
-    "className": "page-wrapper lh p-ear-wax-removal"
+    "className": "page-wrapper lh p-ear-wax-removal",
+    "data-deco-curated": ""
   },
   "children": [
     {
@@ -43,7 +44,9 @@
             "label": "Booking",
             "value": "WhatsApp, 9am–11pm"
           }
-        ]
+        ],
+        "leftShapeSrc": "/images/shape/ear-candle.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp"
       }
     },
     {
@@ -88,8 +91,8 @@
     {
       "type": "AboutIntro",
       "props": {
-        "leftShapeSrc": "/images/shape/about-two-left.webp",
-        "rightShapeSrc": "/images/shape/about-two-right.png",
+        "leftShapeSrc": "/images/shape/about-two-left.webp#off",
+        "rightShapeSrc": "/images/shape/about-two-right.png#off",
         "primaryImage": "/images/services/earcandle/earcandle-2.webp",
         "primaryAlt": "Therapist holding an ear candle at a guest's ear",
         "secondaryImage": "/images/services/earcandle/earcandle-3.webp",
@@ -119,7 +122,7 @@
         {
           "type": "TreatmentPricing",
           "props": {
-            "leftShapeSrc": "/images/shape/package-four-shape-left.webp",
+            "leftShapeSrc": "/images/shape/step-shape-left.webp",
             "images": [
               "/images/services/earcandle/earcandle-4.webp"
             ],
@@ -139,7 +142,8 @@
                   "Anyone wanting a quick wellness treatment"
                 ]
               }
-            ]
+            ],
+            "rightShapeSrc": "/images/shape/leaf/1a-v2.webp"
           }
         }
       ]
@@ -177,7 +181,10 @@
     },
     {
       "type": "TreatmentTestimonials",
-      "props": {}
+      "props": {
+        "leftShapeSrc": "/images/shape/testimonial-two-shape-left.webp",
+        "rightShapeSrc": "/images/shape/leaf/6a.webp"
+      }
     },
     {
       "type": "div",
@@ -189,7 +196,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/about-right-shape.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp#off",
         "image": "/images/services/earcandle/earcandle-5.webp",
         "imageAlt": "Therapist steadying an ear candle as the guest rests",
         "subTitle": "",
@@ -209,7 +216,9 @@
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
         "badgeTopText": "Session",
-        "badgeBottomText": "30 relaxing minutes"
+        "badgeBottomText": "30 relaxing minutes",
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -222,16 +231,9 @@
     {
       "type": "AboutSplitAlt",
       "props": {
-        "leftShapeSrc": "/images/shape/step-shape-left.webp",
-        "rightShapeSrc": "/images/shape/banner-six-shape2.webp",
-        "rightDecoration": {
-          "$jsx": {
-            "type": "FloralDecoration",
-            "props": {
-              "clustered": true
-            }
-          }
-        },
+        "leftShapeSrc": "/images/shape/leaf/10a.webp",
+        "rightShapeSrc": "/images/shape/leaf/2a.webp",
+        "rightDecoration": null,
         "image": "/images/services/earcandle/earcandle-6.webp",
         "imageAlt": "Close-up of a lit hollow ear candle at the ear",
         "subTitle": "",
@@ -262,7 +264,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/banner-three-shape2.png",
+        "rightShapeSrc": "/images/shape/banner-three-shape2.png#off",
         "image": "/images/services/earcandle/earcandle-7.webp",
         "imageAlt": "Therapist massaging a guest's face after ear candling",
         "subTitle": "",
@@ -280,7 +282,9 @@
         "buttonText": "Book Now",
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
-        "showBadge": false
+        "showBadge": false,
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -351,7 +355,9 @@
                 "question": "Can I ask for a female or male therapist for my ear candle treatment?",
                 "answer": "Yes. Tell us your preference when you book your ear candle treatment on WhatsApp and we'll arrange a female or male therapist, at our Seminyak spa or at your villa or hotel."
               }
-            ]
+            ],
+            "leftShapeSrc": "/images/shape/leaf/13a.webp",
+            "rightShapeSrc": "/images/shape/leaf/8a.webp"
           }
         }
       ]
@@ -365,8 +371,8 @@
         {
           "type": "ServiceSlider",
           "props": {
-            "leftShapeSrc": "/images/shape/service-shape-left.webp",
-            "rightShapeSrc": "/images/shape/service-shape-right.webp",
+            "leftShapeSrc": "/images/shape/service-shape-left.webp#off",
+            "rightShapeSrc": "/images/shape/service-shape-right.webp#off",
             "subTitle": "Good Together",
             "title": "Treatments to Pair with an Ear Candle",
             "text": "Book one of these with an ear candle treatment and enjoy both in one visit.",
@@ -394,7 +400,9 @@
             "backgroundImage": "/images/services/earcandle/earcandle-9.webp",
             "title": "A Quiet 30 Minutes for Your Head and Ears",
             "text": "Thirty minutes of warmth and light massage, a quiet break in a busy holiday. Available at our spa, or as home service around Seminyak.",
-            "closingText": "Reserve your ear candle on WhatsApp, 9am to 11pm."
+            "closingText": "Reserve your ear candle on WhatsApp, 9am to 11pm.",
+            "leftShapeSrc": "/images/shape/about-two-left.webp",
+            "rightShapeSrc": "/images/shape/about-two-left.webp"
           }
         }
       ]

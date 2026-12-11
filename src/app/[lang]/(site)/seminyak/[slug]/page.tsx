@@ -13,7 +13,7 @@ import { withDots } from "@/lib/price";
 import { priceTiles, type PriceTiles } from "@/lib/priceTiles";
 import { treatmentSchema } from "@/lib/schema";
 import { getTreatmentContent } from "@/lib/treatments/content";
-import { appendChild, faqItems, insertBefore, withProps, type TreeNode } from "@/lib/treatments/tree";
+import { appendChild, faqItems, insertBefore, withDefaultProps, withProps, type TreeNode } from "@/lib/treatments/tree";
 
 /**
  * Treatment pages: /seminyak/balinese-massage/, /seminyak/facial/, …
@@ -221,7 +221,8 @@ export default async function TreatmentPage({ params }: Props) {
   const heading = bannerHeading(content.tree);
   const localHeading = heading !== undefined && !readsInLanguage(heading.map((part) => t(part)).join(" "), locale);
   const decorated = Object.entries(SHAPES).reduce(
-    (tree, [type, props]) => withProps(tree, type, props),
+    // Defaults: a page can set or leave out its own (lymphatic FAQ, 8 Dec).
+    (tree, [type, props]) => withDefaultProps(tree, type, props),
     withProps(
       withProps(content.tree, "PageBanner", {
         ...(localHeading && { englishName: content.name }),

@@ -1,7 +1,8 @@
 {
   "type": "div",
   "props": {
-    "className": "page-wrapper lh p-waxing-salon"
+    "className": "page-wrapper lh p-waxing-salon",
+    "data-deco-curated": ""
   },
   "children": [
     {
@@ -47,7 +48,9 @@
             "label": "Booking",
             "value": "WhatsApp, 9am–11pm"
           }
-        ]
+        ],
+        "leftShapeSrc": "/images/shape/testimonial-two-shape-left.webp",
+        "rightShapeSrc": "/images/shape/feature-six-shape.webp#off"
       }
     },
     {
@@ -92,8 +95,8 @@
     {
       "type": "AboutIntro",
       "props": {
-        "leftShapeSrc": "/images/shape/about-two-left.webp",
-        "rightShapeSrc": "/images/shape/about-two-right.png",
+        "leftShapeSrc": "/images/shape/about-two-left.webp#off",
+        "rightShapeSrc": "/images/shape/about-two-right.png#off",
         "primaryImage": "/images/services/waxing/waxing-2.webp",
         "primaryAlt": "Therapist applying wax to a guest's forearm",
         "secondaryImage": "/images/services/waxing/waxing-3.webp",
@@ -123,7 +126,7 @@
         {
           "type": "TreatmentPricing",
           "props": {
-            "leftShapeSrc": "/images/shape/package-four-shape-left.webp",
+            "leftShapeSrc": "/images/shape/step-shape-left.webp",
             "images": [
               "/images/services/waxing/waxing-7.webp",
               "/images/services/waxing/waxing-8.webp",
@@ -186,7 +189,8 @@
                   "Upper lip · IDR 99.000"
                 ]
               }
-            ]
+            ],
+            "rightShapeSrc": "/images/shape/leaf/13a.webp"
           }
         }
       ]
@@ -224,7 +228,10 @@
     },
     {
       "type": "TreatmentTestimonials",
-      "props": {}
+      "props": {
+        "leftShapeSrc": "/images/shape/leaf/6a.webp",
+        "rightShapeSrc": "/images/shape/leaf/17a.webp"
+      }
     },
     {
       "type": "div",
@@ -236,7 +243,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/about-right-shape.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp#off",
         "image": "/images/services/waxing/waxing-11.webp",
         "imageAlt": "Wax strip pressed onto a guest's leg",
         "subTitle": "",
@@ -256,7 +263,9 @@
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
         "badgeTopText": "Made with",
-        "badgeBottomText": "Olive oil strip wax"
+        "badgeBottomText": "Olive oil strip wax",
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -269,16 +278,9 @@
     {
       "type": "AboutSplitAlt",
       "props": {
-        "leftShapeSrc": "/images/shape/step-shape-left.webp",
-        "rightShapeSrc": "/images/shape/banner-six-shape2.webp",
-        "rightDecoration": {
-          "$jsx": {
-            "type": "FloralDecoration",
-            "props": {
-              "clustered": true
-            }
-          }
-        },
+        "leftShapeSrc": "/images/shape/leaf/1a-v2.webp",
+        "rightShapeSrc": "/images/shape/leaf/5a.webp",
+        "rightDecoration": null,
         "image": "/images/services/waxing/waxing-12.webp",
         "imageAlt": "Warm honey-coloured wax dripping from a spatula",
         "subTitle": "",
@@ -310,7 +312,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/banner-three-shape2.png",
+        "rightShapeSrc": "/images/shape/banner-three-shape2.png#off",
         "image": "/images/services/waxing/waxing-13.webp",
         "imageAlt": "Wax shaping a guest's eyebrow",
         "subTitle": "",
@@ -329,7 +331,9 @@
         "buttonText": "Book Now",
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
-        "showBadge": false
+        "showBadge": false,
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -400,7 +404,9 @@
                 "question": "Can I ask for a female or male therapist for my waxing?",
                 "answer": "Yes. Tell us your preference when you book your wax on WhatsApp and we'll arrange a female or male therapist, at our Seminyak spa or at your villa or hotel."
               }
-            ]
+            ],
+            "leftShapeSrc": "/images/shape/leaf/11a.webp",
+            "rightShapeSrc": "/images/shape/leaf/8a.webp"
           }
         }
       ]
@@ -414,8 +420,8 @@
         {
           "type": "ServiceSlider",
           "props": {
-            "leftShapeSrc": "/images/shape/service-shape-left.webp",
-            "rightShapeSrc": "/images/shape/service-shape-right.webp",
+            "leftShapeSrc": "/images/shape/service-shape-left.webp#off",
+            "rightShapeSrc": "/images/shape/service-shape-right.webp#off",
             "subTitle": "Good Together",
             "title": "Treatments to Pair with Waxing",
             "text": "Book one of these with waxing and enjoy both in one visit.",
@@ -443,7 +449,9 @@
             "backgroundImage": "/images/services/waxing/waxing-15.webp",
             "title": "Waxing at Our Seminyak Spa or Your Villa",
             "text": "Careful technique, quality products, and personal service keep your skin smooth and refreshed, for a beach holiday, a special occasion, or your regular routine. At our spa, or at your villa or hotel.",
-            "closingText": "Book your wax at our spa or at your villa."
+            "closingText": "Book your wax at our spa or at your villa.",
+            "leftShapeSrc": "/images/shape/about-two-left.webp",
+            "rightShapeSrc": "/images/shape/about-two-left.webp"
           }
         }
       ]

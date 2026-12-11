@@ -1,7 +1,9 @@
 {
   "type": "div",
   "props": {
-    "className": "page-wrapper lh p-manicure-pedicure"
+    "className": "page-wrapper lh p-manicure-pedicure",
+    "data-deco-curated": "",
+    "data-deco-start": "R"
   },
   "children": [
     {
@@ -47,7 +49,9 @@
             "label": "Booking",
             "value": "WhatsApp, 9am–11pm"
           }
-        ]
+        ],
+        "leftShapeSrc": "/images/shape/testimonial-two-shape-left.webp",
+        "rightShapeSrc": "/images/shape/leaf/12a.webp"
       }
     },
     {
@@ -92,8 +96,8 @@
     {
       "type": "AboutIntro",
       "props": {
-        "leftShapeSrc": "/images/shape/about-two-left.webp",
-        "rightShapeSrc": "/images/shape/about-two-right.png",
+        "leftShapeSrc": "/images/shape/about-two-left.webp#off",
+        "rightShapeSrc": "/images/shape/about-two-right.png#off",
         "primaryImage": "/images/services/manicurepedicure/manicurepedicure-2.webp",
         "primaryAlt": "Nail therapist giving a manicure at a nail table",
         "secondaryImage": "/images/services/manicurepedicure/manicurepedicure-3.webp",
@@ -264,7 +268,8 @@
                   "icon": "/images/spa/Manicure.svg"
                 }
               }
-            }
+            },
+            "rightShapeSrc": "/images/shape/leaf/1a-v2.webp"
           }
         }
       ]
@@ -302,7 +307,10 @@
     },
     {
       "type": "TreatmentTestimonials",
-      "props": {}
+      "props": {
+        "leftShapeSrc": "/images/shape/leaf/6a.webp",
+        "rightShapeSrc": "/images/shape/leaf/10a.webp"
+      }
     },
     {
       "type": "div",
@@ -314,7 +322,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/about-right-shape.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp#off",
         "image": "/images/services/manicurepedicure/manicurepedicure-8.webp",
         "imageAlt": "Nail therapist filing a guest's nails",
         "subTitle": "",
@@ -333,7 +341,9 @@
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
         "badgeTopText": "Care for",
-        "badgeBottomText": "Nails, cuticles & skin"
+        "badgeBottomText": "Nails, cuticles & skin",
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -346,16 +356,9 @@
     {
       "type": "AboutSplitAlt",
       "props": {
-        "leftShapeSrc": "/images/shape/step-shape-left.webp",
-        "rightShapeSrc": "/images/shape/banner-six-shape2.webp",
-        "rightDecoration": {
-          "$jsx": {
-            "type": "FloralDecoration",
-            "props": {
-              "clustered": true
-            }
-          }
-        },
+        "leftShapeSrc": "/images/shape/leaf/2a.webp",
+        "rightShapeSrc": "/images/shape/leaf/17a.webp",
+        "rightDecoration": null,
         "image": "/images/services/manicurepedicure/manicurepedicure-9.webp",
         "imageAlt": "Clean, buffed fingernails after a manicure",
         "subTitle": "",
@@ -387,7 +390,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/banner-three-shape2.png",
+        "rightShapeSrc": "/images/shape/banner-three-shape2.png#off",
         "image": "/images/services/manicurepedicure/manicurepedicure-10.webp",
         "imageAlt": "Foot file smoothing the sole during a pedicure",
         "subTitle": "",
@@ -406,7 +409,9 @@
         "buttonText": "Book Now",
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
-        "showBadge": false
+        "showBadge": false,
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -465,7 +470,9 @@
                 "question": "Can I ask for a female or male therapist for my manicure and pedicure?",
                 "answer": "Yes. Tell us your preference when you book your manicure and pedicure on WhatsApp and we'll arrange a female or male therapist, at our Seminyak spa or at your villa or hotel."
               }
-            ]
+            ],
+            "leftShapeSrc": "/images/shape/leaf/9a.webp",
+            "rightShapeSrc": "/images/shape/leaf/3a.webp"
           }
         }
       ]
@@ -479,8 +486,8 @@
         {
           "type": "ServiceSlider",
           "props": {
-            "leftShapeSrc": "/images/shape/service-shape-left.webp",
-            "rightShapeSrc": "/images/shape/service-shape-right.webp",
+            "leftShapeSrc": "/images/shape/service-shape-left.webp#off",
+            "rightShapeSrc": "/images/shape/service-shape-right.webp#off",
             "subTitle": "Good Together",
             "title": "Treatments to Pair with a Manicure & Pedicure",
             "text": "Book one of these with a manicure and pedicure and enjoy both in one visit.",
@@ -508,7 +515,9 @@
             "backgroundImage": "/images/services/manicurepedicure/manicurepedicure-12.webp",
             "title": "Keep Your Hands and Feet Looking Their Best",
             "text": "Well-groomed nails are about comfort as much as appearance. Professional manicure and pedicure care in a calm setting, at our spa or at your villa or hotel.",
-            "closingText": "Reserve your manicure and pedicure and leave with neat, polished nails."
+            "closingText": "Reserve your manicure and pedicure and leave with neat, polished nails.",
+            "leftShapeSrc": "/images/shape/about-two-left.webp",
+            "rightShapeSrc": "/images/shape/about-two-left.webp"
           }
         }
       ]

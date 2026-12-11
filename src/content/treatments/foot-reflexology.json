@@ -1,7 +1,8 @@
 {
   "type": "div",
   "props": {
-    "className": "page-wrapper lh p-foot-reflexology"
+    "className": "page-wrapper lh p-foot-reflexology",
+    "data-deco-curated": ""
   },
   "children": [
     {
@@ -42,7 +43,9 @@
             "label": "Booking",
             "value": "WhatsApp, 9am–11pm"
           }
-        ]
+        ],
+        "leftShapeSrc": "/images/shape/leaf/6a.webp",
+        "rightShapeSrc": "/images/shape/leaf/9a.webp#off"
       }
     },
     {
@@ -87,8 +90,8 @@
     {
       "type": "AboutIntro",
       "props": {
-        "leftShapeSrc": "/images/shape/about-two-left.webp",
-        "rightShapeSrc": "/images/shape/about-two-right.png",
+        "leftShapeSrc": "/images/shape/about-two-left.webp#off",
+        "rightShapeSrc": "/images/shape/about-two-right.png#off",
         "primaryImage": "/images/services/footreflexology/footreflexology-2.webp",
         "primaryAlt": "Therapist giving a foot reflexology session",
         "secondaryImage": "/images/services/footreflexology/footreflexology-3.webp",
@@ -118,7 +121,7 @@
         {
           "type": "TreatmentPricing",
           "props": {
-            "leftShapeSrc": "/images/shape/package-four-shape-left.webp",
+            "leftShapeSrc": "/images/shape/step-shape-left.webp",
             "images": [
               "/images/services/footreflexology/footreflexology-4.webp",
               "/images/services/footreflexology/footreflexology-5.webp",
@@ -160,7 +163,8 @@
                   "Extended pressure-point treatment"
                 ]
               }
-            ]
+            ],
+            "rightShapeSrc": "/images/shape/leaf/11a.webp"
           }
         }
       ]
@@ -198,7 +202,10 @@
     },
     {
       "type": "TreatmentTestimonials",
-      "props": {}
+      "props": {
+        "leftShapeSrc": "/images/shape/leaf/12a.webp",
+        "rightShapeSrc": "/images/shape/leaf/3a.webp"
+      }
     },
     {
       "type": "div",
@@ -210,7 +217,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/about-right-shape.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp#off",
         "image": "/images/services/footreflexology/footreflexology-7.webp",
         "imageAlt": "Therapist holding a guest's foot during reflexology",
         "subTitle": "",
@@ -230,7 +237,9 @@
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
         "badgeTopText": "Focus",
-        "badgeBottomText": "Reflex points on the feet"
+        "badgeBottomText": "Reflex points on the feet",
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -243,16 +252,9 @@
     {
       "type": "AboutSplitAlt",
       "props": {
-        "leftShapeSrc": "/images/shape/step-shape-left.webp",
-        "rightShapeSrc": "/images/shape/banner-six-shape2.webp",
-        "rightDecoration": {
-          "$jsx": {
-            "type": "FloralDecoration",
-            "props": {
-              "clustered": true
-            }
-          }
-        },
+        "leftShapeSrc": "/images/shape/leaf/13a.webp",
+        "rightShapeSrc": "/images/shape/leaf/10a.webp",
+        "rightDecoration": null,
         "image": "/images/services/footreflexology/footreflexology-8.webp",
         "imageAlt": "Wooden stick and thumb working the arch of the foot",
         "subTitle": "",
@@ -284,7 +286,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/banner-three-shape2.png",
+        "rightShapeSrc": "/images/shape/banner-three-shape2.png#off",
         "image": "/images/services/footreflexology/footreflexology-9.webp",
         "imageAlt": "Therapist working the sole of a guest's foot",
         "subTitle": "",
@@ -302,7 +304,9 @@
         "buttonText": "Book Now",
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
-        "showBadge": false
+        "showBadge": false,
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -361,7 +365,9 @@
                 "question": "Can I ask for a female or male therapist for my foot reflexology?",
                 "answer": "Yes. Tell us your preference when you book your foot reflexology on WhatsApp and we'll arrange a female or male therapist, at our Seminyak spa or at your villa or hotel."
               }
-            ]
+            ],
+            "leftShapeSrc": "/images/shape/leaf/8a.webp",
+            "rightShapeSrc": "/images/shape/leaf/1a-v2.webp"
           }
         }
       ]
@@ -375,8 +381,8 @@
         {
           "type": "ServiceSlider",
           "props": {
-            "leftShapeSrc": "/images/shape/service-shape-left.webp",
-            "rightShapeSrc": "/images/shape/service-shape-right.webp",
+            "leftShapeSrc": "/images/shape/service-shape-left.webp#off",
+            "rightShapeSrc": "/images/shape/service-shape-right.webp#off",
             "subTitle": "Good Together",
             "title": "Treatments to Pair with Foot Reflexology",
             "text": "Book one of these with foot reflexology and enjoy both in one visit.",
@@ -404,7 +410,9 @@
             "backgroundImage": "/images/services/footreflexology/footreflexology-11.webp",
             "title": "Ease Tired Feet with Reflexology",
             "text": "Long days exploring Bali end with tired feet. Reflexology eases them with careful pressure-point work. Visit our spa, or stay put with home service.",
-            "closingText": "Reserve your foot reflexology on WhatsApp, 9am to 11pm."
+            "closingText": "Reserve your foot reflexology on WhatsApp, 9am to 11pm.",
+            "leftShapeSrc": "/images/shape/leaf/17a.webp",
+            "rightShapeSrc": "/images/shape/leaf/17a.webp"
           }
         }
       ]

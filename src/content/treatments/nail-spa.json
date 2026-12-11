@@ -1,7 +1,8 @@
 {
   "type": "div",
   "props": {
-    "className": "page-wrapper lh p-nail-spa"
+    "className": "page-wrapper lh p-nail-spa",
+    "data-deco-curated": ""
   },
   "children": [
     {
@@ -47,7 +48,9 @@
             "label": "Booking",
             "value": "WhatsApp, 9am–11pm. Bring a reference photo if you have one"
           }
-        ]
+        ],
+        "leftShapeSrc": "/images/shape/testimonial-two-shape-left.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp"
       }
     },
     {
@@ -92,8 +95,8 @@
     {
       "type": "AboutIntro",
       "props": {
-        "leftShapeSrc": "/images/shape/about-two-left.webp",
-        "rightShapeSrc": "/images/shape/about-two-right.png",
+        "leftShapeSrc": "/images/shape/about-two-left.webp#off",
+        "rightShapeSrc": "/images/shape/about-two-right.png#off",
         "primaryImage": "/images/services/nailart/nailart-2.webp",
         "primaryAlt": "Nail therapist painting a guest's nails",
         "secondaryImage": "/images/services/nailart/nailart-3.webp",
@@ -123,7 +126,7 @@
         {
           "type": "TreatmentPricing",
           "props": {
-            "leftShapeSrc": "/images/shape/package-four-shape-left.webp",
+            "leftShapeSrc": "/images/shape/step-shape-left.webp",
             "images": [
               "/images/services/nailart/nailart-4.webp",
               "/images/services/manicurepedicure/manicurepedicure-6.webp",
@@ -165,7 +168,8 @@
                   "Guests wanting extra durability"
                 ]
               }
-            ]
+            ],
+            "rightShapeSrc": "/images/shape/leaf/5a.webp"
           }
         }
       ]
@@ -203,7 +207,10 @@
     },
     {
       "type": "TreatmentTestimonials",
-      "props": {}
+      "props": {
+        "leftShapeSrc": "/images/shape/leaf/8a.webp",
+        "rightShapeSrc": "/images/shape/leaf/13a.webp"
+      }
     },
     {
       "type": "div",
@@ -215,7 +222,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/about-right-shape.webp",
+        "rightShapeSrc": "/images/shape/about-right-shape.webp#off",
         "image": "/images/services/nailart/nailart-7.webp",
         "imageAlt": "Hands with glossy red nail polish",
         "subTitle": "",
@@ -235,7 +242,9 @@
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
         "badgeTopText": "Finish",
-        "badgeBottomText": "Long-lasting gel shine"
+        "badgeBottomText": "Long-lasting gel shine",
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -248,16 +257,9 @@
     {
       "type": "AboutSplitAlt",
       "props": {
-        "leftShapeSrc": "/images/shape/step-shape-left.webp",
-        "rightShapeSrc": "/images/shape/banner-six-shape2.webp",
-        "rightDecoration": {
-          "$jsx": {
-            "type": "FloralDecoration",
-            "props": {
-              "clustered": true
-            }
-          }
-        },
+        "leftShapeSrc": "/images/shape/leaf/17a.webp",
+        "rightShapeSrc": "/images/shape/leaf/15a.webp",
+        "rightDecoration": null,
         "image": "/images/services/nailart/nailart-8.webp",
         "imageAlt": "Nail therapist showing a guest a chart of polish colours",
         "subTitle": "",
@@ -288,7 +290,7 @@
     {
       "type": "AboutSplit",
       "props": {
-        "rightShapeSrc": "/images/shape/banner-three-shape2.png",
+        "rightShapeSrc": "/images/shape/banner-three-shape2.png#off",
         "image": "/images/services/nailart/nailart-9.webp",
         "imageAlt": "Lilac nail polish with white tips",
         "subTitle": "",
@@ -307,7 +309,9 @@
         "buttonText": "Book Now",
         "buttonLink": "https://wa.me/6287863175144",
         "treatmentLayout": true,
-        "showBadge": false
+        "showBadge": false,
+        "leftShapeSrc": "/images/shape/feature-six-shape.webp#off",
+        "rightDecoration": null
       }
     },
     {
@@ -374,7 +378,9 @@
                 "question": "Can I ask for a female or male therapist for my gel nails?",
                 "answer": "Yes. Tell us your preference when you book your gel nails on WhatsApp and we'll arrange a female or male therapist, at our Seminyak spa or at your villa or hotel."
               }
-            ]
+            ],
+            "leftShapeSrc": "/images/shape/leaf/12a.webp",
+            "rightShapeSrc": "/images/shape/leaf/10a.webp"
           }
         }
       ]
@@ -388,8 +394,8 @@
         {
           "type": "ServiceSlider",
           "props": {
-            "leftShapeSrc": "/images/shape/service-shape-left.webp",
-            "rightShapeSrc": "/images/shape/service-shape-right.webp",
+            "leftShapeSrc": "/images/shape/service-shape-left.webp#off",
+            "rightShapeSrc": "/images/shape/service-shape-right.webp#off",
             "subTitle": "Good Together",
             "title": "Treatments to Pair with Gel Nails",
             "text": "Book one of these with gel nails and nail art and enjoy both in one visit.",
@@ -417,7 +423,9 @@
             "backgroundImage": "/images/services/nailart/nailart-11.webp",
             "title": "Gel Nails at Our Seminyak Spa or Your Villa",
             "text": "Personalised nail designs created with professional care and long-lasting gel products, for a beach holiday, a dinner, a wedding, or simply because.",
-            "closingText": "Leave with polished nails that feel as beautiful as they look."
+            "closingText": "Leave with polished nails that feel as beautiful as they look.",
+            "leftShapeSrc": "/images/shape/leaf/9a.webp",
+            "rightShapeSrc": "/images/shape/leaf/9a.webp"
           }
         }
       ]

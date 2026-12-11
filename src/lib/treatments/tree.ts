@@ -126,6 +126,16 @@ export function withProps(tree: TreeNode, type: string, props: Record<string, Tr
   return visit(tree);
 }
 
+/** Like withProps, but as defaults: props the page's own content sets win. */
+export function withDefaultProps(tree: TreeNode, type: string, props: Record<string, TreeValue>): TreeNode {
+  const visit = (node: TreeNode): TreeNode => ({
+    ...node,
+    ...(node.type === type ? { props: { ...props, ...(node.props ?? {}) } } : {}),
+    ...(node.children ? { children: node.children.map((c) => (typeof c === "string" ? c : visit(c))) } : {}),
+  });
+  return visit(tree);
+}
+
 /** Whether an element, or anything inside it, is of one of the given types. */
 function contains(node: TreeNode, types: string[]): boolean {
   return types.includes(node.type) || (node.children ?? []).some((c) => typeof c !== "string" && contains(c, types));
